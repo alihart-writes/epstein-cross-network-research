@@ -1,0 +1,13 @@
+﻿query,disposition,document_ids,next_step
+G4S / Wackenhut,Commercial relationship and subpoena records,EFTA01157828; EFTA00725394; EFTA01157550,"Check invoices, full contract and pay history."
+Palantir / Palentir / Thiel,Investment discussions and due diligence; settlement unverified,EFTA00664427; EFTA02448060; EFTA02666567; EFTA00807234; EFTA01019239,"Check cap table, purchase agreements and ledger."
+Carbyne / Reporty / Trae Stephens,"Wire instruction, introduction, testimony, independent financing announcement",EFTA01404004; EFTA02656963; KAHN154,"Check settled wires, cap table and series allocations."
+Stephen Cohen,Prospective retreat list only,EFTA00701362,No verified attendance or contact.
+Amentum / PAE,Posthumous FBI FOIA administrative support,EFTA00173844,Do not treat as Epstein business relationship.
+CoreCivic,Unrelated legal news digest after death,EFTA00040903,No graph edge from incidental mention.
+LexisNexis,Legal research output,EFTA00800253,No commercial link established.
+Alex / Alexander Karp,No verified relevant match in reviewed results,,Brad Karp is a different person.
+Palmer Luckey,No verified direct match in reviewed results,,Social media claims are not evidence.
+GEO Group,No verified direct business match in reviewed results,,Separate congressional discussion and shared financier paths.
+Securus / Global Crossing Airlines,No verified direct match in reviewed results,,Prior financial context retained.
+Carahsoft / PenLink / ShadowDragon,No verified direct match in reviewed results,,Search not exhaustive.
