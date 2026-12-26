@@ -929,7 +929,7 @@
       "name": "ERGO Ltd",
       "kind": "Company",
       "sector": "Epstein records",
-      "desc": "Named beneficiary on Reporty wire instruction; settlement not verified."
+      "desc": "Named beneficiary on Reporty wire instruction; internal report records $1M investment via Ergo; independent settlement not verified."
     },
     {
       "id": "stephens",
@@ -951,6 +951,55 @@
       "kind": "Person",
       "sector": "Financial bridge",
       "desc": "Copied on Carbyne introduction; Kahn uncertain about co-investment or introduction."
+    },
+    {
+      "id": "bly",
+      "name": "Adam Bly",
+      "kind": "Public business figure",
+      "sector": "Financial bridge",
+      "desc": "Seed founder identified in released business correspondence."
+    },
+    {
+      "id": "seed",
+      "name": "Seed Media Group",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Business discussed in loan and proposed sale correspondence."
+    },
+    {
+      "id": "trparent",
+      "name": "Thomson Reuters Corporation",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Parent group; distinct from Thomson Reuters Special Services."
+    },
+    {
+      "id": "glocer",
+      "name": "Tom Glocer",
+      "kind": "Public business figure",
+      "sector": "Financial bridge",
+      "desc": "Thomson Reuters CEO in 2010; former CEO by 2013 AdFin financing."
+    },
+    {
+      "id": "adfin",
+      "name": "AdFin Solutions Inc.",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Digital advertising analytics company; stock purchase agreement lists Southern Trust and Glocer."
+    },
+    {
+      "id": "axon",
+      "name": "Axon Enterprise Inc.",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Additional enforcement-network context; acquired Carbyne in 2026; federal awards to Axon."
+    },
+    {
+      "id": "haze",
+      "name": "Haze Trust",
+      "kind": "Trust",
+      "sector": "Epstein records",
+      "desc": "Named account/asset holder in internal January 2019 valuation report."
     }
   ],
   "edges": [
@@ -1692,9 +1741,10 @@
       "basis": "Released record (OCR mirror)",
       "amount": "",
       "description": "Fiszel describes having shares available in response to Palantir IPO discussion.",
-      "limit": "Statement only; no audited ownership or transaction.",
+      "limit": "Statement only; no audited ownership or transaction. Marketing presentation describes historical private investments, not Honeycomb fund holdings.",
       "refs": [
-        "EFTA01019239"
+        "EFTA01019239",
+        "EFTA00803491"
       ]
     },
     {
@@ -1878,12 +1928,13 @@
       "period": "2009–2010",
       "basis": "Released record (OCR mirror)",
       "amount": "$20,932.56 in two expense entries",
-      "description": "Expense statement concerning Epstein lists two Wackenhut expenses; State Attorney correspondence corroborates use of private security.",
+      "description": "Expense statement concerning Epstein lists two Wackenhut expenses; State Attorney correspondence corroborates use of private security. Contemporaneous corrections records corroborate the service relationship.",
       "limit": "Historical listed expenses, not independently audited bank transfers or detention procurement.",
       "refs": [
         "EFTA00725394",
         "EFTA01157828",
-        "FL-STATE"
+        "FL-STATE",
+        "EFTA01625438"
       ]
     },
     {
@@ -1931,6 +1982,385 @@
       "refs": [
         "ALLIED-G4S",
         "G4S-RENAME"
+      ]
+    },
+    {
+      "id": "E68",
+      "a": "ep",
+      "b": "bly",
+      "relationship": "Loan correspondence / debt repayment proposal",
+      "period": "2010–2012",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$300k principal in Nov 2012 proposal",
+      "description": "Business correspondence records loan discussions and a proposal concerning debt to Epstein.",
+      "limit": "No original executed note or independently audited repayment history; $300k is proposed principal basis.",
+      "refs": [
+        "EFTA02413562",
+        "EFTA00659997",
+        "EFTA01975786"
+      ]
+    },
+    {
+      "id": "E69",
+      "a": "bly",
+      "b": "seed",
+      "relationship": "Founder / business activities",
+      "period": "2010–2012",
+      "basis": "Released record (OCR mirror)",
+      "amount": "",
+      "description": "Bly identifies himself as Seed founder and CEO and discusses company debt.",
+      "limit": "Loan transfer to Seed proposed, not established.",
+      "refs": [
+        "EFTA00659997",
+        "EFTA02412656"
+      ]
+    },
+    {
+      "id": "E70",
+      "a": "bly",
+      "b": "trparent",
+      "relationship": "Reported potential company sale discussions",
+      "period": "2010-06–07",
+      "basis": "Released record (OCR mirror)",
+      "amount": "",
+      "description": "Bly informs Epstein of meetings and describes possible Thomson Reuters acquisition.",
+      "limit": "Sender report only; no completed acquisition or Epstein dealings with Thomson Reuters established.",
+      "refs": [
+        "EFTA02413562",
+        "EFTA02412656",
+        "EFTA00738234",
+        "SCIENCEBLOGS"
+      ]
+    },
+    {
+      "id": "E71",
+      "a": "bly",
+      "b": "relx",
+      "relationship": "Planned meeting with Reed Elsevier",
+      "period": "2010-06-02",
+      "basis": "Released record (OCR mirror)",
+      "amount": "",
+      "description": "Bly reports planned Reed Elsevier meeting in Europe; later corporate name RELX.",
+      "limit": "No attendance or transaction established; not a LexisNexis Risk Solutions contact.",
+      "refs": [
+        "EFTA02413562",
+        "RELX-NAME"
+      ]
+    },
+    {
+      "id": "E72",
+      "a": "bly",
+      "b": "ff",
+      "relationship": "Reported talks about PLA.NET",
+      "period": "2010-06-15",
+      "basis": "Released record (OCR mirror)",
+      "amount": "",
+      "description": "Bly reports discussions with Founders Fund about a product.",
+      "limit": "Sender report; no Founders Fund investment verified.",
+      "refs": [
+        "EFTA02412656"
+      ]
+    },
+    {
+      "id": "E73",
+      "a": "bly",
+      "b": "glocer",
+      "relationship": "Reported business meeting",
+      "period": "2010-07-13",
+      "basis": "Released record (OCR mirror)",
+      "amount": "",
+      "description": "Bly reports having met Glocer and hopes for a sale.",
+      "limit": "Sender report, not independent confirmation of meeting or buyer intent.",
+      "refs": [
+        "EFTA00738234",
+        "TR-2010"
+      ]
+    },
+    {
+      "id": "E74",
+      "a": "glocer",
+      "b": "trparent",
+      "relationship": "Historical chief executive",
+      "period": "2010; former CEO by 2013",
+      "basis": "Official corporate / launch sources",
+      "amount": "",
+      "description": "2010 annual report identifies Glocer as CEO; AdFin 2013 announcement identifies him as former CEO.",
+      "limit": "Personal investment after departure is not a Thomson Reuters investment.",
+      "refs": [
+        "TR-2010",
+        "ADFIN-2013"
+      ]
+    },
+    {
+      "id": "E75",
+      "a": "stc",
+      "b": "adfin",
+      "relationship": "Listed Series A purchase amounts",
+      "period": "2013-04-10; 2013-07-23",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$624,999.81 combined listed price",
+      "description": "Schedule lists Southern Trust 1,142,857 and 285,714 shares at $499,999.94 and $124,999.87.",
+      "limit": "Do not count optional purchases or add to later carrying amount; audited settlement not obtained.",
+      "refs": [
+        "EFTA00289560"
+      ]
+    },
+    {
+      "id": "E76",
+      "a": "glocer",
+      "b": "adfin",
+      "relationship": "Listed Series A purchaser",
+      "period": "2013-04-10",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$99,999.81 listed price",
+      "description": "Same April closing schedule names Glocer for 228,571 shares. Launch announcement names him investor/adviser.",
+      "limit": "Personal investment, not a current corporate role or evidence of a joint transaction between Southern Trust and Thomson Reuters.",
+      "refs": [
+        "EFTA00289560",
+        "ADFIN-2013"
+      ]
+    },
+    {
+      "id": "E77",
+      "a": "ep",
+      "b": "adfin",
+      "relationship": "Historical investment amount in internal report",
+      "period": "2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$875,000 investment amount",
+      "description": "Internal valuation report carries AdFin at $875,000, apparently under Butterfly Trust.",
+      "limit": "Accounting entry, not separately additive to Southern Trust closing schedule; reconcile vehicle and wires.",
+      "refs": [
+        "EFTA00811948"
+      ]
+    },
+    {
+      "id": "E78",
+      "a": "trparent",
+      "b": "tr",
+      "relationship": "Corporate unit affiliation",
+      "period": "2026",
+      "basis": "News reporting",
+      "amount": "",
+      "description": "Reuters identifies Thomson Reuters Special Services as company unit and ICE supplier.",
+      "limit": "Historical former CEO’s private investment does not establish TRSS involvement.",
+      "refs": [
+        "TR-TRSS"
+      ]
+    },
+    {
+      "id": "E79",
+      "a": "tr",
+      "b": "hsi",
+      "relationship": "Contract (tracker R070)",
+      "period": "FY2026",
+      "basis": "Existing archive record",
+      "amount": "",
+      "description": "Baseline federal award 70CMSD26FC0000069.",
+      "limit": "Not connected to 2010 sale discussions or historic AdFin investment by funding trace.",
+      "refs": [
+        "BASE-R070-0",
+        "BASE-R070-1"
+      ]
+    },
+    {
+      "id": "E80",
+      "a": "relx",
+      "b": "lex",
+      "relationship": "Risk business segment ownership",
+      "period": "Current corporate source",
+      "basis": "Official corporate source",
+      "amount": "",
+      "description": "RELX identifies LexisNexis Risk Solutions as its risk segment.",
+      "limit": "A planned meeting with historical parent is not proof of contact with this subsidiary.",
+      "refs": [
+        "RELX-RISK",
+        "RELX-NAME"
+      ]
+    },
+    {
+      "id": "E81",
+      "a": "lex",
+      "b": "hsi",
+      "relationship": "Contract (tracker R068)",
+      "period": "2021",
+      "basis": "Existing archive record",
+      "amount": "",
+      "description": "Baseline award 70CMSD21C00000001.",
+      "limit": "No direct relationship or financial trace from Epstein.",
+      "refs": [
+        "BASE-R068-0"
+      ]
+    },
+    {
+      "id": "E82",
+      "a": "carbyne",
+      "b": "axon",
+      "relationship": "Acquired by Axon",
+      "period": "2026-02-18",
+      "basis": "Official financial filing",
+      "amount": "$551.7M net cash paid; $563.2M incremental consideration",
+      "description": "Axon reports acquiring remaining 89.3% of Carbyne.",
+      "limit": "Different deal measures; no proof Epstein estate retained shares or received proceeds; no link to ICE award funds. CEO reportedly said estate did not hold stock before closing; indirect partnership interests or actual proceeds not independently verified.",
+      "refs": [
+        "AXON-Q2",
+        "CARBYNE-FORBES"
+      ]
+    },
+    {
+      "id": "E83",
+      "a": "axon",
+      "b": "ice",
+      "relationship": "Federal procurement award",
+      "period": "2026-07-20",
+      "basis": "Official federal procurement",
+      "amount": "",
+      "description": "USAspending identifies ICE as awarding and funding agency under PIID 70CMSW26FR0000045.",
+      "limit": "No Carbyne involvement or fatality attribution shown. Supplementary node, not baseline edit.",
+      "refs": [
+        "AXON-ICE"
+      ]
+    },
+    {
+      "id": "E84",
+      "a": "thiel",
+      "b": "clear",
+      "relationship": "Reported early investment converted to equity",
+      "period": "2017; 2019",
+      "basis": "News reporting (spokesperson statement)",
+      "amount": "$200,000 reported",
+      "description": "Thiel spokesperson told NYT 2017 funding converted to Clearview equity in 2019.",
+      "limit": "Distinct from Valar or Founders Fund; no Epstein funding of Clearview established.",
+      "refs": [
+        "NYT-CLEAR"
+      ]
+    },
+    {
+      "id": "E85",
+      "a": "clear",
+      "b": "hsi",
+      "relationship": "Contract (tracker R073)",
+      "period": "2025–2027",
+      "basis": "Existing archive record",
+      "amount": "",
+      "description": "Baseline HSI facial recognition award.",
+      "limit": "No link to Epstein funding or civil-removal use inferred.",
+      "refs": [
+        "BASE-R073-0"
+      ]
+    },
+    {
+      "id": "E86",
+      "a": "stc",
+      "b": "vf2",
+      "relationship": "Recorded cumulative funded amount",
+      "period": "2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$14.25M funded vs $15M commitment",
+      "description": "Internal report lists cumulative Fund II funded amount and commitment.",
+      "limit": "Snapshot not audited; do not add to partial bank exhibit transfers.",
+      "refs": [
+        "EFTA00811948"
+      ]
+    },
+    {
+      "id": "E87",
+      "a": "stc",
+      "b": "vf3",
+      "relationship": "Recorded cumulative funded amount",
+      "period": "2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$23.5M funded vs $25M commitment",
+      "description": "Internal report lists cumulative Fund III funded amount and commitment.",
+      "limit": "Snapshot not audited; do not add to partial bank exhibit transfers.",
+      "refs": [
+        "EFTA00811948"
+      ]
+    },
+    {
+      "id": "E88",
+      "a": "stc",
+      "b": "honey",
+      "relationship": "Honeycomb carrying value in internal report",
+      "period": "2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$49,101,108 carrying value",
+      "description": "Internal report lists Honeycomb under Southern Trust hedge funds.",
+      "limit": "Not gross wires or proof of Palantir holdings; end date earlier than last wire in exhibit.",
+      "refs": [
+        "EFTA00811948"
+      ]
+    },
+    {
+      "id": "E89",
+      "a": "ep",
+      "b": "carbyne",
+      "relationship": "Reporty via Ergo investment entry",
+      "period": "2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$1M investment amount",
+      "description": "Internal report corroborates $1M recorded investment via Ergo.",
+      "limit": "Not additional to $1M instruction or witness estimate; no equity-sale proceeds traced.",
+      "refs": [
+        "EFTA00811948",
+        "EFTA01404004"
+      ]
+    },
+    {
+      "id": "E90",
+      "a": "stc",
+      "b": "boa",
+      "relationship": "Preferred security position at Merrill",
+      "period": "2018-03-08; 2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "$1M reported cost; $972,600 carrying value",
+      "description": "Internal valuation report lists Bank of America preferred holding.",
+      "limit": "Secondary-market or issuance channel not established; not funding for detention operations.",
+      "refs": [
+        "EFTA00811948"
+      ]
+    },
+    {
+      "id": "E91",
+      "a": "haze",
+      "b": "jpm",
+      "relationship": "Preferred security listed in portfolio",
+      "period": "2011-05-10; 2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "",
+      "description": "Internal valuation report lists JPMorgan Chase preferred security under Haze Trust.",
+      "limit": "OCR columns unclear; no amount extracted; no direct issuance or detention funding established.",
+      "refs": [
+        "EFTA00811948"
+      ]
+    },
+    {
+      "id": "E92",
+      "a": "ep",
+      "b": "haze",
+      "relationship": "Named asset-holding vehicle in internal report",
+      "period": "2019-01-31",
+      "basis": "Released record (OCR mirror)",
+      "amount": "",
+      "description": "Haze Trust is separately listed in the valuation statement of Epstein-related assets.",
+      "limit": "Not a determination of legal beneficial ownership.",
+      "refs": [
+        "EFTA00811948"
+      ]
+    },
+    {
+      "id": "E93",
+      "a": "ads",
+      "b": "alliedhold",
+      "relationship": "First-lien term loan holding (later snapshot)",
+      "period": "2026-09-30 snapshot",
+      "basis": "Quarterly filing mirror; official locator",
+      "amount": "$47.445M par; $47.438M cost; $47.574M fair value",
+      "description": "Quarterly schedule of investments reports Allied Universal Holdco LLC first lien term loan, maturity 2032-08-20.",
+      "limit": "Separate dated portfolio snapshot, not incremental lending or trace of Epstein-origin money. Do not add to the September 2025 row.",
+      "refs": [
+        "ADS-26",
+        "ADS-26-SEC"
       ]
     }
   ],
@@ -2052,8 +2482,8 @@
       "https://www.sec.gov/Archives/edgar/data/1837532/000095017024124223/ck0001837532-20240930.htm"
     ],
     "ADS-26": [
-      "Apollo Debt Solutions BDC 2026-09-30 10-Q • Note 1, Organization",
-      "https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm"
+      "Apollo Debt Solutions BDC 2026-09-30 quarterly report (filing mirror)",
+      "https://financialfilings.com/filings/apollo-debt-solutions-bdc/interim-quarterly-report/2026/75740091/"
     ],
     "AMT-26": [
       "Amentum 2026-04-24 First Amendment • parties; administrative agent",
@@ -2238,6 +2668,154 @@
     "CARBYNE-EMAIL": [
       "EFTA02656963 • secondary email extract",
       "https://ithildin.app/sources/efta02656963/"
+    ],
+    "EFTA01625438": [
+      "EFTA01625438 • Corrections supervision record OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set10/01625/EFTA01625438.html"
+    ],
+    "EFTA02413562": [
+      "EFTA02413562 • Email OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set11/02413/EFTA02413562.html"
+    ],
+    "EFTA02412656": [
+      "EFTA02412656 • Email OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set11/02412/EFTA02412656.html"
+    ],
+    "EFTA00738234": [
+      "EFTA00738234 • Email OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set9/00738/EFTA00738234.html"
+    ],
+    "EFTA01975786": [
+      "EFTA01975786 • Email OCR",
+      "https://efta.threats.watch/documents/efta01975786"
+    ],
+    "EFTA00659997": [
+      "EFTA00659997 • Email OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set9/00659/EFTA00659997.html"
+    ],
+    "EFTA01895680": [
+      "EFTA01895680 • Email OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set10/01895/EFTA01895680.html"
+    ],
+    "EFTA00289560": [
+      "EFTA00289560 • Stock purchase agreement OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html"
+    ],
+    "EFTA02575973": [
+      "EFTA02575973 • Wire instruction OCR",
+      "https://yirah.fi/epstein/en/document/EFTA02575973"
+    ],
+    "EFTA01084694": [
+      "EFTA01084694 • Investor letter OCR",
+      "https://efta.threats.watch/documents/EFTA01084694"
+    ],
+    "EFTA00811948": [
+      "EFTA00811948 • Internal valuation report OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html"
+    ],
+    "EFTA02470780": [
+      "EFTA02470780 • Email OCR",
+      "https://epsteinnetwork.org/d/EFTA02470780.html"
+    ],
+    "AXON-Q2": [
+      "Axon June 30 2026 financial filing • business combinations",
+      "https://investor.axon.com/sec-filings?action=view&filer=Ticker%3AAXON&item=1023551&pagetemplate=basic"
+    ],
+    "AXON-ICE": [
+      "USAspending • ICE award 70CMSW26FR0000045 to Axon",
+      "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000045_7012_70B03C23D00000006_7014/"
+    ],
+    "TR-2010": [
+      "Thomson Reuters 2010 annual report • chief executive",
+      "https://ir.thomsonreuters.com/static-files/673eb8da-8900-4de1-a4f5-bee2f382bb09#page=134"
+    ],
+    "TR-TRSS": [
+      "Reuters • June 10 2026 shareholder vote and ICE supplier unit",
+      "https://www.reuters.com/legal/legalindustry/thomson-reuters-faces-shareholder-vote-over-ice-contracts-2026-06-10/"
+    ],
+    "RELX-NAME": [
+      "RELX corporate name changes effective July 1 2015",
+      "https://www.relx.com/media/press-releases/archive/30-06-2015"
+    ],
+    "RELX-RISK": [
+      "RELX risk business segment",
+      "https://www.relx.com/our-business/market-segments/risk"
+    ],
+    "ADFIN-2013": [
+      "AdFin launch announcement • former Reuters CEO investor and adviser",
+      "https://adtechdaily.com/2013/10/03/adfin-brings-price-transparency-advanced-analytics-to-digital-media/"
+    ],
+    "NYT-CLEAR": [
+      "New York Times 2020 • statement from Thiel spokesperson, university-hosted copy",
+      "https://courses.cs.duke.edu/compsci342/spring20/netid/news/nytimes-face-company.pdf#page=5"
+    ],
+    "OAK-HILL-SEC": [
+      "Twilio 2018 proxy • separate Jeffrey Epstein, former Oracle CFO and Oak Hill senior adviser",
+      "https://www.sec.gov/Archives/edgar/data/1447669/000104746918003291/a2235427zdef14a.htm"
+    ],
+    "ODN-COURT": [
+      "Delaware Chancery ODN Holding opinion (2020), p. 52",
+      "https://courts.delaware.gov/Opinions/Download.aspx?id=305060#page=54"
+    ],
+    "SCIENCEBLOGS": [
+      "Retraction Watch • National Geographic statement on ScienceBlogs operations",
+      "https://retractionwatch.com/2011/04/25/so-who-bought-scienceblogs-retraction-watch-exclusive-national-geographic/"
+    ],
+    "ADFIN-WIRE-LEAD": [
+      "Epstein Exposed index of potential AdFin bank transaction records (discovery only)",
+      "https://epsteinexposed.com/money/entity/adfin-solutions-inc"
+    ],
+    "BASE-R068-0": [
+      "USAspending: LexisNexis ICE award 70CMSD21C00000001",
+      "https://www.usaspending.gov/award/CONT_AWD_70CMSD21C00000001_7012_-NONE-_-NONE-"
+    ],
+    "BASE-R069-0": [
+      "RELX annual report 2025, risk segment",
+      "https://www.relx.com/~/media/Files/R/RELX-Group/documents/reports/annual-reports/relx-2025-annual-report.pdf#page=12"
+    ],
+    "BASE-R070-0": [
+      "USAspending: Thomson Reuters Special Services 70CMSD26FC0000069",
+      "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FC0000069_7012_70CMSD26A00000008_7012/"
+    ],
+    "BASE-R070-1": [
+      "TRSS intelligence and surveillance awards, December 2026",
+      "https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services"
+    ],
+    "BASE-R073-0": [
+      "USAspending: Clearview AI 70CMSD25P00000111",
+      "https://www.usaspending.gov/award/CONT_AWD_70CMSD25P00000111_7012_-NONE-_-NONE-"
+    ],
+    "EFTA01656051": [
+      "EFTA01656051 • posthumous FBI news briefing OCR",
+      "https://efta.threats.watch/documents/EFTA01656051"
+    ],
+    "EFTA00601577": [
+      "EFTA00601577 • expert report appendix OCR",
+      "https://tommycarstensen.com/epstein/data/documents/set9/00601/EFTA00601577.html"
+    ],
+    "ADS-26-SEC": [
+      "Apollo Debt Solutions BDC 2026-09-30 SEC filing (official locator)",
+      "https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm"
+    ],
+    "EFTA00803491": [
+      "EFTA00803491 • Honeycomb marketing presentation, slide 17 EFTA00803507",
+      "https://tommycarstensen.com/epstein/data/documents/set9/00803/EFTA00803491.html"
+    ],
+    "EFTA00150682": [
+      "EFTA00150682 • 2020 news digest, Congressional hearing listing",
+      "https://tommycarstensen.com/epstein/data/documents/set9/00150/EFTA00150682.html"
+    ],
+    "CARBYNE-FORBES": [
+      "Forbes 2026-02-10 • attributed Carbyne CEO statement before acquisition",
+      "https://tollbit.forbes.com/sites/thomasbrewster/2026/02/10/epstein-police-surveillance-investments-with-ehud-barak/"
+    ],
+    "EFTA00588812": [
+      "EFTA00588812 • proposed Reporty financing term sheet",
+      "https://efta.threats.watch/documents/EFTA00588812?q=%22the+Preferred+Directors%22"
+    ],
+    "INDYKE-2026": [
+      "House Oversight • Darren Indyke deposition, 2026-03-19",
+      "https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf"
     ]
   },
   "baseline": {
@@ -5583,9 +6161,9 @@
     {
       "id": "L07",
       "lead": "Current Apollo BDC debt positions",
-      "status": "Pending newer schedule verification",
-      "reason": "2026 organization note verified, but latest Allied/Amentum line items could not be independently recovered. Retain dated 2025 and 2024 snapshots only.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm"
+      "status": "Dated Allied update verified; Amentum unresolved",
+      "reason": "Sept 2026 mirror lists Allied loan at $47.445M par. Exact Amentum/Amazon Holdco name not found in reviewed current schedule; no inference of disposal. Retain dated 2024 Amentum snapshot.",
+      "source": "https://financialfilings.com/filings/apollo-debt-solutions-bdc/interim-quarterly-report/2026/75740091/ | https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm"
     },
     {
       "id": "L08",
@@ -5611,9 +6189,9 @@
     {
       "id": "L11",
       "lead": "Palantir share ownership",
-      "status": "Hold — transaction unverified",
-      "reason": "Multiple investment discussions and research records; no executed share purchase or custody statement.",
-      "source": "https://ithildin.app/sources/efta02448060/"
+      "status": "Search complete for this tranche — ownership unverified",
+      "reason": "Share discussions plus Fiszel’s historic private investment presentation do not prove a Palantir transaction by Epstein or Honeycomb.",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00803/EFTA00803491.html | https://ithildin.app/sources/efta02448060/"
     },
     {
       "id": "L12",
@@ -5653,12 +6231,54 @@
     {
       "id": "L17",
       "lead": "Honeycomb look-through",
-      "status": "Hold — allocation unverified",
-      "reason": "Transfers to Honeycomb Partners LP do not establish underlying Palantir holdings.",
-      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf"
+      "status": "Search complete for this tranche — look-through unverified",
+      "reason": "Honeycomb presentation describes Fiszel’s historic private investments, including Palantir, but does not establish fund-level positions or Epstein-origin capital.",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00803/EFTA00803491.html | https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf"
+    },
+    {
+      "id": "L18",
+      "lead": "Oak Hill / Platinum Equity",
+      "status": "Identity exclusion",
+      "reason": "2020 ODN opinion refers to an adviser named Jeffrey Epstein; Twilio proxy identifies a different Jeffrey Epstein, former Oracle CFO, as Oak Hill senior adviser in the relevant period. No edge without independent identity verification.",
+      "source": "https://courts.delaware.gov/Opinions/Download.aspx?id=305060#page=54 | https://www.sec.gov/Archives/edgar/data/1447669/000104746918003291/a2235427zdef14a.htm"
+    },
+    {
+      "id": "L19",
+      "lead": "AdFin valuation and settlement records",
+      "status": "Reconciliation attempted — bank originals outstanding",
+      "reason": "Three candidate bank-record IDs EFTA01284188, EFTA01285161, EFTA01285806 are not independently accessible in reviewed mirrors. $875k accounting entry and listed closing prices remain distinct; no bank rows added.",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html | https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html | https://epsteinexposed.com/money/entity/adfin-solutions-inc"
+    },
+    {
+      "id": "L20",
+      "lead": "Bly / Thomson Reuters / RELX",
+      "status": "Reported interest or planned meeting only",
+      "reason": "No concluded sale to Thomson Reuters or meeting with Reed Elsevier established. Former CEO’s 2013 personal investment is distinct from corporate activity.",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set11/02413/EFTA02413562.html | https://tommycarstensen.com/epstein/data/documents/set9/00738/EFTA00738234.html"
+    },
+    {
+      "id": "L21",
+      "lead": "Carbyne sale proceeds",
+      "status": "Attributed estate stock denial; indirect proceeds unknown",
+      "reason": "CEO reportedly said estate did not hold stock before acquisition. Neither cap table at closing nor indirect partnership distributions independently verified. No estimate of sale profits.",
+      "source": "https://investor.axon.com/sec-filings?action=view&filer=Ticker%3AAXON&item=1023551&pagetemplate=basic | https://tollbit.forbes.com/sites/thomasbrewster/2026/02/10/epstein-police-surveillance-investments-with-ehud-barak/"
+    },
+    {
+      "id": "L22",
+      "lead": "Valar and Honeycomb reconciliation",
+      "status": "Dated balance and cash separated; original records outstanding",
+      "reason": "Jan 2019 accounting balances and partial exhibit wires are distinct measures; Indyke cautioned against treating unrealized valuations as proceeds.",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html | https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf | https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf"
+    },
+    {
+      "id": "L23",
+      "lead": "Clearview indirect path",
+      "status": "Not direct funding",
+      "reason": "Spokesperson-confirmed reported Thiel investment is not evidence Epstein or Valar funded Clearview.",
+      "source": "https://courses.cs.duke.edu/compsci342/spring20/netid/news/nytimes-face-company.pdf#page=5"
     }
   ],
-  "version": "Research tranche 3",
+  "version": "Research tranche 5",
   "updated": "2026-12-26",
   "documents": [
     {
@@ -5840,6 +6460,186 @@
       "observation": "LexisNexis search output appears under lawyer’s account.",
       "limitation": "Routine legal research artifact; no Epstein commercial relationship established.",
       "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00800/EFTA00800253.html"
+    },
+    {
+      "document_id": "EFTA01625438",
+      "date": "2009-07-22–24",
+      "entities": "Wackenhut; Epstein",
+      "record_type": "Corrections supervision record OCR",
+      "observation": "Contemporaneous supervision notes independently identify Wackenhut providing residence security. Relevant pages EFTA01625544–45.",
+      "limitation": "Corroborates services, not wrongdoing; no personal or supervision details reproduced.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set10/01625/EFTA01625438.html"
+    },
+    {
+      "document_id": "EFTA02413562",
+      "date": "2010-06-02",
+      "entities": "Adam Bly; Epstein; Thomson Reuters; Reed Elsevier",
+      "record_type": "Email OCR",
+      "observation": "Bly reports meeting Thomson Reuters and a planned meeting with Reed Elsevier; requests loan maturity extension.",
+      "limitation": "Sender report only; does not establish completed transaction or Reed Elsevier meeting.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set11/02413/EFTA02413562.html"
+    },
+    {
+      "document_id": "EFTA02412656",
+      "date": "2010-06-15–16",
+      "entities": "Adam Bly; Epstein; Thomson Reuters; Tom Glocer; Founders Fund",
+      "record_type": "Email OCR",
+      "observation": "Bly reports interest from Thomson Reuters, planned Glocer meeting, and talks with Founders Fund about PLA.NET.",
+      "limitation": "No completed investment or acquisition shown; no evidence Epstein met these businesses.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set11/02412/EFTA02412656.html"
+    },
+    {
+      "document_id": "EFTA00738234",
+      "date": "2010-07-13",
+      "entities": "Adam Bly; Epstein; Tom Glocer; Thomson Reuters",
+      "record_type": "Email OCR",
+      "observation": "Bly reports meeting then-CEO Glocer and describes a potential sale to Thomson Reuters; closing still to be arranged.",
+      "limitation": "Bly’s own characterization, not independent confirmation by Thomson Reuters.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00738/EFTA00738234.html"
+    },
+    {
+      "document_id": "EFTA01975786",
+      "date": "2012-11-28",
+      "entities": "Adam Bly; Seed; Epstein",
+      "record_type": "Email OCR",
+      "observation": "Epstein questions a proposed interest payment arrangement on $300,000 principal at a 24% default rate.",
+      "limitation": "Revised proposal not executed repayment schedule or original principal.",
+      "source_url": "https://efta.threats.watch/documents/efta01975786"
+    },
+    {
+      "document_id": "EFTA00659997",
+      "date": "2012-04-30",
+      "entities": "Adam Bly; Seed; Epstein",
+      "record_type": "Email OCR",
+      "observation": "Bly reports debt owed to Epstein and proposes transferring loan to Seed.",
+      "limitation": "Does not establish legal transfer or original wire.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00659/EFTA00659997.html"
+    },
+    {
+      "document_id": "EFTA01895680",
+      "date": "2013-04-18",
+      "entities": "Bly; Epstein; Tom Glocer",
+      "record_type": "Email OCR",
+      "observation": "Bly asks whether Epstein is interested in leading a deal with Glocer and another investor.",
+      "limitation": "Company and closing not established by this message.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set10/01895/EFTA01895680.html"
+    },
+    {
+      "document_id": "EFTA00289560",
+      "date": "2012-12-28–2013-07-23",
+      "entities": "AdFin; Southern Trust; Tom Glocer",
+      "record_type": "Stock purchase agreement OCR",
+      "observation": "Exhibit A, pages 25–26 (EFTA00289584–85), names Glocer as purchaser of 228,571 shares for $99,999.81 and Southern Trust for 1,142,857 shares at $499,999.94 (April 10); Southern Trust is listed for another 285,714 shares at $124,999.87 (July 23).",
+      "limitation": "Stock-purchase schedule and counterpart pages, not independently audited settlement. Subsequent options not counted.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html"
+    },
+    {
+      "document_id": "EFTA02575973",
+      "date": "2013-10",
+      "entities": "Southern Trust; AdFin",
+      "record_type": "Wire instruction OCR",
+      "observation": "Email requests $125,000 Southern Trust wire to AdFin.",
+      "limitation": "Instruction only; date from indexed record; not merged with closing amounts.",
+      "source_url": "https://yirah.fi/epstein/en/document/EFTA02575973"
+    },
+    {
+      "document_id": "EFTA01084694",
+      "date": "2016-02-16",
+      "entities": "AdFin; David Mitchell; Cantor Venture",
+      "record_type": "Investor letter OCR",
+      "observation": "Mitchell describes AdFin board approval of a Cantor Venture financing proposal and resulting dilution of prior shareholders.",
+      "limitation": "Letter reports proposed financing and dilution, not audit or proof of actual closing.",
+      "source_url": "https://efta.threats.watch/documents/EFTA01084694"
+    },
+    {
+      "document_id": "EFTA00811948",
+      "date": "2019-01-31",
+      "entities": "Southern Trust; AdFin; Reporty; Valar; Honeycomb; Bank of America; JPMorgan",
+      "record_type": "Internal valuation report OCR",
+      "observation": "EFTA00811953 lists AdFin $875k, Reporty via Ergo $1m, Valar II $14.25m funded, Valar III $23.5m funded. EFTA00811952 lists Honeycomb $49.10m carrying value; fixed income section lists Bank of America $1m cost and JPMorgan preferred securities.",
+      "limitation": "Internal report, not audited; distinct measures and dates. No direct Palantir holding identified in this one report.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html"
+    },
+    {
+      "document_id": "EFTA02470780",
+      "date": "2016-02-28",
+      "entities": "Epstein; Thiel; Barak; Valar",
+      "record_type": "Email OCR",
+      "observation": "Epstein asks Thiel for feedback from Valar on Barak’s company.",
+      "limitation": "Context of Reporty pitch corroborated by reporting; no purchase.",
+      "source_url": "https://epsteinnetwork.org/d/EFTA02470780.html"
+    },
+    {
+      "document_id": "EFTA01656051",
+      "date": "2024-09-04",
+      "entities": "Clearview AI",
+      "record_type": "Posthumous news briefing",
+      "observation": "A news digest includes unrelated reporting about Clearview AI.",
+      "limitation": "Not an Epstein business or financial relationship.",
+      "source_url": "https://efta.threats.watch/documents/EFTA01656051"
+    },
+    {
+      "document_id": "EFTA00601577",
+      "date": "2016 case listed in appendix",
+      "entities": "Aramark",
+      "record_type": "Unrelated case list",
+      "observation": "Expert biography lists an unrelated civil case involving Aramark.",
+      "limitation": "No Epstein commercial relationship established.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00601/EFTA00601577.html"
+    },
+    {
+      "document_id": "ADS-26",
+      "date": "2026-09-30",
+      "entities": "Apollo Debt Solutions BDC; Allied Universal Holdco LLC",
+      "record_type": "Quarterly filing mirror",
+      "observation": "Schedule of investments lists first lien term loan maturing 2032-08-20: $47,445,000 par, $47,438,000 cost, $47,574,000 fair value.",
+      "limitation": "Amounts converted from thousands. Dated held position, not original lender, new capital or current balance after period. Official filing locator recorded separately; not independently downloaded.",
+      "source_url": "https://financialfilings.com/filings/apollo-debt-solutions-bdc/interim-quarterly-report/2026/75740091/"
+    },
+    {
+      "document_id": "EFTA00803491",
+      "date": "Undated presentation",
+      "entities": "David Fiszel; Honeycomb; Palantir",
+      "record_type": "Marketing deck OCR",
+      "observation": "Slide 17 names Palantir among Fiszel’s historical private investments.",
+      "limitation": "Does not identify Honeycomb Partners LP as owner, specify an amount or demonstrate Epstein-origin capital in Palantir.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00803/EFTA00803491.html"
+    },
+    {
+      "document_id": "EFTA00150682",
+      "date": "2020-07",
+      "entities": "CoreCivic; Damon Hininger; GEO Group; George Zoley; MTC; LaSalle Corrections",
+      "record_type": "Posthumous news digest OCR",
+      "observation": "Congressional calendar lists an ICE detention oversight hearing and executives from four operators.",
+      "limitation": "Posthumous, unrelated calendar listing; no relationship to Epstein established. No graph edge added.",
+      "source_url": "https://tommycarstensen.com/epstein/data/documents/set9/00150/EFTA00150682.html"
+    },
+    {
+      "document_id": "CARBYNE-FORBES",
+      "date": "2026-02-10",
+      "entities": "Carbyne; Epstein estate",
+      "record_type": "Attributed reporting",
+      "observation": "CEO Amir Elichai reportedly stated before Axon acquisition that the estate did not hold stock and he was unaware of Epstein’s investment.",
+      "limitation": "Company statement is not an audited cap table or proof about indirect partnership interests or distributions.",
+      "source_url": "https://tollbit.forbes.com/sites/thomasbrewster/2026/02/10/epstein-police-surveillance-investments-with-ehud-barak/"
+    },
+    {
+      "document_id": "EFTA00588812",
+      "date": "2014-12 (draft)",
+      "entities": "Reporty; prospective investors",
+      "record_type": "Nonbinding draft term sheet OCR",
+      "observation": "Proposed financing of up to $1.5 million by an entity under Ehud Barak’s control.",
+      "limitation": "Not executed financing or proof of an Epstein investment; do not combine with $1M historical accounting entry.",
+      "source_url": "https://efta.threats.watch/documents/EFTA00588812?q=%22the+Preferred+Directors%22"
+    },
+    {
+      "document_id": "INDYKE-2026",
+      "date": "2026-03-19",
+      "entities": "Valar; Epstein estate",
+      "record_type": "Congressional deposition",
+      "observation": "Questioner referenced an approximate $170M Valar valuation; Indyke cautioned concerning unrealized amounts.",
+      "limitation": "Question is not sworn confirmation of a realized amount or estate proceeds. No new monetary ledger row.",
+      "source_url": "https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf"
     }
   ],
   "fileSearchLog": [
@@ -5914,6 +6714,114 @@
       "disposition": "No verified direct match in reviewed results",
       "document_ids": "",
       "next_step": "Search not exhaustive."
+    },
+    {
+      "query": "Thomson Reuters / Tom Glocer / Seed",
+      "disposition": "Reported sale talks; same-round AdFin purchaser",
+      "document_ids": "EFTA02413562; EFTA02412656; EFTA00738234; EFTA00289560",
+      "next_step": "Separate former CEO private investment from TRSS corporate contract."
+    },
+    {
+      "query": "Reed Elsevier / RELX",
+      "disposition": "Planned meeting only",
+      "document_ids": "EFTA02413562",
+      "next_step": "Confirm whether meeting occurred; no deal evidence."
+    },
+    {
+      "query": "AdFin / Southern Trust",
+      "disposition": "Stock schedule and internal investment entry",
+      "document_ids": "EFTA00289560; EFTA00811948",
+      "next_step": "Reconcile counterpart signatures, bank records EFTA01284188, EFTA01285161, EFTA01285806 (index-only)."
+    },
+    {
+      "query": "Axon / Carbyne",
+      "disposition": "Completed later acquisition; ICE award",
+      "document_ids": "AXON-Q2; AXON-ICE",
+      "next_step": "Identify ownership at closing; estate proceeds unverified."
+    },
+    {
+      "query": "Clearview AI",
+      "disposition": "Indirect Thiel investment; 2024 news briefing not direct tie",
+      "document_ids": "NYT-CLEAR; EFTA01656051",
+      "next_step": "Do not confuse news mention or Thiel investment with Epstein investment."
+    },
+    {
+      "query": "Platinum Equity / Oak Hill",
+      "disposition": "Identity collision — exclude pending identity proof",
+      "document_ids": "ODN-COURT; OAK-HILL-SEC",
+      "next_step": "Separate Jeffrey Epstein served as Oak Hill adviser 2011–14; court role fits other person."
+    },
+    {
+      "query": "Wackenhut additional supervision records",
+      "disposition": "Corroborated 2009 security services",
+      "document_ids": "EFTA01625438",
+      "next_step": "Retrieve original redacted supervision pages and contract payment records."
+    },
+    {
+      "query": "Internal portfolio snapshot",
+      "disposition": "Valar, Honeycomb, Reporty, AdFin, preferred bank securities",
+      "document_ids": "EFTA00811948",
+      "next_step": "Reconcile dated positions with bank transactions; no Palantir position identified in this specific report."
+    },
+    {
+      "query": "H.I.G. Capital / American Securities / Securus",
+      "disposition": "No verified relevant tie from targeted results",
+      "document_ids": "",
+      "next_step": "Similar surnames or unrelated results excluded."
+    },
+    {
+      "query": "Aramark",
+      "disposition": "Unrelated litigation in expert biography exhibit",
+      "document_ids": "EFTA00601577",
+      "next_step": "No direct relationship established."
+    },
+    {
+      "query": "Barbaricum",
+      "disposition": "No verified relevant tie found in reviewed searches",
+      "document_ids": "",
+      "next_step": "Newsletter and OCR spelling not proof of entity relationship."
+    },
+    {
+      "query": "Apollo Debt Solutions BDC September 2026 schedule",
+      "disposition": "Allied Universal loan confirmed in filing mirror; Amentum exact name not found",
+      "document_ids": "ADS-26; ADS-26-SEC",
+      "next_step": "Retain time-specific values; original SEC download and later positions not verified."
+    },
+    {
+      "query": "Honeycomb / Fiszel / Palantir presentation",
+      "disposition": "Historic private investment claim; fund holdings unverified",
+      "document_ids": "EFTA00803491; EFTA00803507",
+      "next_step": "Acquire dated fund statements if available."
+    },
+    {
+      "query": "Carbyne estate ownership at Axon acquisition",
+      "disposition": "Attributed CEO statement; indirect distribution unresolved",
+      "document_ids": "CARBYNE-FORBES; AXON-Q2; EFTA00588812",
+      "next_step": "Do not infer proceeds; cap table and partnership distributions required."
+    },
+    {
+      "query": "MTC / Hininger / GEO / LaSalle",
+      "disposition": "Unrelated posthumous congressional hearing listing",
+      "document_ids": "EFTA00150682",
+      "next_step": "Exclude as direct evidence."
+    },
+    {
+      "query": "Talton Communications",
+      "disposition": "OCR false positive in unrelated form; no contractor entity established",
+      "document_ids": "Not reproduced (unrelated sensitive record)",
+      "next_step": "Exclude; no graph edge."
+    },
+    {
+      "query": "AdFin bank record IDs",
+      "disposition": "Discovery index only; document retrieval failed",
+      "document_ids": "EFTA01284188; EFTA01285161; EFTA01285806",
+      "next_step": "No ledger rows added; seek released redacted underlying records."
+    },
+    {
+      "query": "All baseline company and person nodes (86)",
+      "disposition": "Targeted indexed name and alias queries logged; not full corpus",
+      "document_ids": "epstein-baseline-screen.csv",
+      "next_step": "No-match results are limited to returned indexed results, not exoneration."
     }
   ],
   "honeycombTransfers": [
@@ -5956,6 +6864,1098 @@
       "bank_bates": "DB-SDNY-0008154",
       "pdf_page": 3,
       "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf"
+    }
+  ],
+  "investmentSnapshots": [
+    {
+      "date": "2013-04-10",
+      "holder": "Southern Trust",
+      "asset": "AdFin",
+      "measure": "Listed share purchase price",
+      "amount_usd": 499999.94,
+      "bates": "EFTA00289584",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html",
+      "limitation": "1,142,857 shares; no audited settlement"
+    },
+    {
+      "date": "2013-04-10",
+      "holder": "Tom Glocer",
+      "asset": "AdFin",
+      "measure": "Listed share purchase price",
+      "amount_usd": 99999.81,
+      "bates": "EFTA00289584",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html",
+      "limitation": "228,571 shares; personal, not Thomson Reuters investment"
+    },
+    {
+      "date": "2013-07-23",
+      "holder": "Southern Trust",
+      "asset": "AdFin",
+      "measure": "Listed share purchase price",
+      "amount_usd": 124999.87,
+      "bates": "EFTA00289585",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html",
+      "limitation": "285,714 shares; option terms excluded"
+    },
+    {
+      "date": "2019-01-31",
+      "holder": "Epstein-related portfolio",
+      "asset": "AdFin",
+      "measure": "Internal investment amount",
+      "amount_usd": 875000,
+      "bates": "EFTA00811953",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html",
+      "limitation": "Not additive to share purchase amounts"
+    },
+    {
+      "date": "2019-01-31",
+      "holder": "Epstein-related portfolio",
+      "asset": "Reporty via Ergo",
+      "measure": "Internal investment amount",
+      "amount_usd": 1000000,
+      "bates": "EFTA00811953",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html",
+      "limitation": "Not additive to wire instruction or testimony"
+    },
+    {
+      "date": "2019-01-31",
+      "holder": "Southern Trust",
+      "asset": "Valar Global Fund II",
+      "measure": "Cumulative funded amount",
+      "amount_usd": 14250000,
+      "bates": "EFTA00811953",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html",
+      "limitation": "Not additive to partial transfer ledger"
+    },
+    {
+      "date": "2019-01-31",
+      "holder": "Southern Trust",
+      "asset": "Valar Global Fund III",
+      "measure": "Cumulative funded amount",
+      "amount_usd": 23500000,
+      "bates": "EFTA00811953",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html",
+      "limitation": "Not additive to partial transfer ledger"
+    },
+    {
+      "date": "2019-01-31",
+      "holder": "Southern Trust",
+      "asset": "Honeycomb",
+      "measure": "Internal carrying value",
+      "amount_usd": 49101108,
+      "bates": "EFTA00811952–53",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html",
+      "limitation": "Not gross wires; no Palantir allocation established"
+    },
+    {
+      "date": "2019-01-31",
+      "holder": "Southern Trust",
+      "asset": "Bank of America preferred",
+      "measure": "Reported acquisition cost",
+      "amount_usd": 1000000,
+      "bates": "EFTA00811950–51",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html",
+      "limitation": "Not necessarily primary issuance or bank funding"
+    },
+    {
+      "date": "2019-01-31",
+      "holder": "Southern Trust",
+      "asset": "Bank of America preferred",
+      "measure": "Internal carrying value",
+      "amount_usd": 972600,
+      "bates": "EFTA00811950–51",
+      "source": "https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html",
+      "limitation": "Same holding as prior cost row; do not sum"
+    }
+  ],
+  "baselineScreen": [
+    {
+      "node_id": "geo",
+      "name": "The GEO Group",
+      "kind": "Company",
+      "query": "(\"GEO Group\" OR \"GEO Group Inc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Posthumous contextual mention; historical financial paths",
+      "reference": "L05; EFTA00150682",
+      "limitation": "2020 hearing; separate dated financing paths."
+    },
+    {
+      "node_id": "core",
+      "name": "CoreCivic",
+      "kind": "Company",
+      "query": "(\"CoreCivic\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Posthumous contextual mention; historical financial paths",
+      "reference": "L06; L15; EFTA00150682",
+      "limitation": "2020 hearing and news digest, not personal contact."
+    },
+    {
+      "node_id": "mtc",
+      "name": "Management & Training Corp.",
+      "kind": "Company",
+      "query": "(\"Management & Training Corporation\" OR \"Management and Training Corporation\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Posthumous contextual mention",
+      "reference": "EFTA00150682",
+      "limitation": "2020 hearing calendar, unrelated to Epstein."
+    },
+    {
+      "node_id": "las",
+      "name": "LaSalle Corrections",
+      "kind": "Company",
+      "query": "(\"LaSalle Corrections\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Posthumous contextual mention",
+      "reference": "EFTA00150682",
+      "limitation": "2020 hearing calendar, unrelated to Epstein."
+    },
+    {
+      "node_id": "ags",
+      "name": "Akima Global Services",
+      "kind": "Company",
+      "query": "(\"Akima Global Services\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "aip",
+      "name": "Akima Infrastructure Protection",
+      "kind": "Company",
+      "query": "(\"Akima Infrastructure Protection\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "akima",
+      "name": "Akima",
+      "kind": "Company",
+      "query": "(\"Akima\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "nana",
+      "name": "NANA Regional Corporation",
+      "kind": "Company",
+      "query": "(\"NANA Regional Corporation\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "ica",
+      "name": "Immigration Centers of America",
+      "kind": "Company",
+      "query": "(\"Immigration Centers of America\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "zoley",
+      "name": "George C. Zoley",
+      "kind": "Person",
+      "query": "(\"George Zoley\" OR \"George C. Zoley\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Posthumous contextual mention",
+      "reference": "EFTA00150682",
+      "limitation": "2020 hearing calendar, unrelated to Epstein."
+    },
+    {
+      "node_id": "donahue",
+      "name": "David Donahue",
+      "kind": "Person",
+      "query": "(\"David Donahue\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "swindle",
+      "name": "Patrick D. Swindle",
+      "kind": "Person",
+      "query": "(\"Patrick Swindle\" OR \"Patrick D. Swindle\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "hininger",
+      "name": "Damon T. Hininger",
+      "kind": "Person",
+      "query": "(\"Damon Hininger\" OR \"Damon T. Hininger\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Posthumous contextual mention",
+      "reference": "EFTA00150682",
+      "limitation": "2020 hearing calendar, unrelated to Epstein."
+    },
+    {
+      "node_id": "garfinkle",
+      "name": "David M. Garfinkle",
+      "kind": "Person",
+      "query": "(\"David Garfinkle\" OR \"David M. Garfinkle\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "grande",
+      "name": "Anthony L. Grande",
+      "kind": "Person",
+      "query": "(\"Anthony Grande\" OR \"Anthony L. Grande\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "mayberry",
+      "name": "Lucibeth N. Mayberry",
+      "kind": "Person",
+      "query": "(\"Lucibeth Mayberry\" OR \"Lucibeth N. Mayberry\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "acq",
+      "name": "Acquisition Logistics LLC",
+      "kind": "Company",
+      "query": "(\"Acquisition Logistics LLC\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "ament",
+      "name": "Amentum Services",
+      "kind": "Company",
+      "query": "(\"Amentum\" OR \"PAE\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Posthumous contextual record and historic credit position",
+      "reference": "L07; L14",
+      "limitation": "PAE retrieval work and dated financing; no direct contact established."
+    },
+    {
+      "node_id": "loyal",
+      "name": "Loyal Source Government Services",
+      "kind": "Company",
+      "query": "(\"Loyal Source Government Services\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "dmg",
+      "name": "Disaster Management Group",
+      "kind": "Company",
+      "query": "(\"Disaster Management Group\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "csi",
+      "name": "CSI Aviation",
+      "kind": "Company",
+      "query": "(\"CSI Aviation\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect subcontracting path only",
+      "reference": "aviation view",
+      "limitation": "No direct relationship verified."
+    },
+    {
+      "node_id": "globalx",
+      "name": "Global Crossing Airlines (GlobalX)",
+      "kind": "Company",
+      "query": "(\"Global Crossing Airlines\" OR \"GlobalX\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect financing path only",
+      "reference": "aviation view",
+      "limitation": "No direct relationship verified."
+    },
+    {
+      "node_id": "globalparent",
+      "name": "Global Crossing Airlines Group",
+      "kind": "Company",
+      "query": "(\"Global Crossing Airlines Group\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect financing path only",
+      "reference": "aviation view",
+      "limitation": "No direct relationship verified."
+    },
+    {
+      "node_id": "avelo",
+      "name": "Avelo Airlines",
+      "kind": "Company",
+      "query": "(\"Avelo Airlines\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "mvm",
+      "name": "MVM Inc.",
+      "kind": "Company",
+      "query": "(\"MVM Inc.\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "trail",
+      "name": "Trailboss Enterprises",
+      "kind": "Company",
+      "query": "(\"Trailboss Enterprises\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "g4s",
+      "name": "G4S Secure Solutions (USA)",
+      "kind": "Company",
+      "query": "(\"G4S\" OR \"Wackenhut\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Direct historical service relationship",
+      "reference": "E65; L12",
+      "limitation": "Historical Wackenhut contract/expense and supervision records, not immigration procurement."
+    },
+    {
+      "node_id": "allied",
+      "name": "Allied Universal",
+      "kind": "Company",
+      "query": "(\"Allied Universal\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect corporate succession and dated credit position",
+      "reference": "E32; E33; E93",
+      "limitation": "Later parent of G4S; no historical direct contract established with Allied."
+    },
+    {
+      "node_id": "amer",
+      "name": "Amergis Healthcare Staffing",
+      "kind": "Company",
+      "query": "(\"Amergis Healthcare Staffing\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "well",
+      "name": "Wellpath",
+      "kind": "Company",
+      "query": "(\"Wellpath\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "ara",
+      "name": "Aramark",
+      "kind": "Company",
+      "query": "(\"Aramark\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Unrelated litigation / CV reference",
+      "reference": "RESEARCH-TRANCHE-04.md",
+      "limitation": "No direct relationship established."
+    },
+    {
+      "node_id": "sec",
+      "name": "Securus Technologies",
+      "kind": "Company",
+      "query": "(\"Securus Technologies\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "via",
+      "name": "ViaPath (Global Tel-Link)",
+      "kind": "Company",
+      "query": "(\"ViaPath\" OR \"Global Tel-Link\" OR \"GTL\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "keefe",
+      "name": "Keefe Group",
+      "kind": "Company",
+      "query": "(\"Keefe Group\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "access",
+      "name": "Access Corrections",
+      "kind": "Company",
+      "query": "(\"Access Corrections\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "talton",
+      "name": "Talton Communications",
+      "kind": "Company",
+      "query": "(\"Talton Communications\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "OCR false positive",
+      "reference": "Targeted file search log",
+      "limitation": "Unrelated form OCR; contractor not identified. Sensitive source not reproduced."
+    },
+    {
+      "node_id": "hig",
+      "name": "H.I.G. Capital",
+      "kind": "Company",
+      "query": "(\"H.I.G. Capital\" OR \"HIG Capital\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "platinum",
+      "name": "Platinum Equity",
+      "kind": "Company",
+      "query": "(\"Platinum Equity\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Namesake excluded",
+      "reference": "L18",
+      "limitation": "Other Jeffrey Epstein, former Oracle CFO and adviser; no direct relationship established."
+    },
+    {
+      "node_id": "american",
+      "name": "American Securities",
+      "kind": "Company",
+      "query": "(\"American Securities\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "bi",
+      "name": "BI Incorporated",
+      "kind": "Company",
+      "query": "(\"BI Incorporated\" OR \"BI Inc.\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "pal",
+      "name": "Palantir Technologies",
+      "kind": "Company",
+      "query": "(\"Palantir\" OR \"Palantir Technologies\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Documented discussion; purchase not verified",
+      "reference": "L11; L17",
+      "limitation": "Share offers/discussions and Fiszel historic investments; no executed purchase proven."
+    },
+    {
+      "node_id": "karp",
+      "name": "Alexander Karp",
+      "kind": "Person",
+      "query": "(\"Alexander Karp\" OR \"Alex Karp\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "thiel",
+      "name": "Peter Thiel",
+      "kind": "Person",
+      "query": "(\"Peter Thiel\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Documented correspondence and investment context",
+      "reference": "EFTA00664427; EFTA02448060",
+      "limitation": "Correspondence and fund context; no direct funding of immigration contracts traced."
+    },
+    {
+      "node_id": "cohen",
+      "name": "Stephen Cohen",
+      "kind": "Person",
+      "query": "(\"Stephen Cohen\" \"Palantir\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Prospective listing only",
+      "reference": "L13",
+      "limitation": "No confirmed attendance or contact."
+    },
+    {
+      "node_id": "sankar",
+      "name": "Shyam Sankar",
+      "kind": "Person",
+      "query": "(\"Shyam Sankar\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "glazer",
+      "name": "David Glazer",
+      "kind": "Person",
+      "query": "(\"David Glazer\" \"Palantir\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "taylor",
+      "name": "Ryan Taylor",
+      "kind": "Person",
+      "query": "(\"Ryan Taylor\" \"Palantir\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "lex",
+      "name": "LexisNexis Risk Solutions",
+      "kind": "Company",
+      "query": "(\"LexisNexis Risk Solutions\" OR \"LexisNexis\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect corporate path; legal research references",
+      "reference": "L20",
+      "limitation": "LexisNexis search/legal outputs are not evidence of commercial Epstein relationship."
+    },
+    {
+      "node_id": "relx",
+      "name": "RELX",
+      "kind": "Company",
+      "query": "(\"RELX\" OR \"Reed Elsevier\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Reported planned meeting via third party",
+      "reference": "EFTA02413562; L20",
+      "limitation": "Historical Reed Elsevier; no completed meeting or deal verified."
+    },
+    {
+      "node_id": "tr",
+      "name": "Thomson Reuters Special Services",
+      "kind": "Company",
+      "query": "(\"Thomson Reuters Special Services\" OR \"Thomson Reuters\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect corporate path only",
+      "reference": "L20",
+      "limitation": "TRSS distinct from parent and former CEO private business."
+    },
+    {
+      "node_id": "pen",
+      "name": "PenLink",
+      "kind": "Company",
+      "query": "(\"PenLink\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "clear",
+      "name": "Clearview AI",
+      "kind": "Company",
+      "query": "(\"Clearview AI\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect Thiel investment path",
+      "reference": "L23",
+      "limitation": "No Epstein capital verified."
+    },
+    {
+      "node_id": "caci",
+      "name": "CACI",
+      "kind": "Company",
+      "query": "(\"CACI\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "and",
+      "name": "Anduril Industries",
+      "kind": "Company",
+      "query": "(\"Anduril Industries\" OR \"Anduril\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "Indirect Thiel / Founders Fund path",
+      "reference": "L11",
+      "limitation": "No direct Epstein relationship verified."
+    },
+    {
+      "node_id": "luckey",
+      "name": "Palmer Luckey",
+      "kind": "Person",
+      "query": "(\"Palmer Luckey\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "ff",
+      "name": "Founders Fund",
+      "kind": "Company",
+      "query": "(\"Founders Fund\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "Reported dialogue and investment-round context",
+      "reference": "EFTA02412656; L16",
+      "limitation": "No Epstein-origin funds traced to Founders Fund."
+    },
+    {
+      "node_id": "fisher",
+      "name": "Fisher Sand & Gravel",
+      "kind": "Company",
+      "query": "(\"Fisher Sand & Gravel\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "lasmgmt",
+      "name": "LaSalle Management",
+      "kind": "Company",
+      "query": "(\"LaSalle Management\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "correct",
+      "name": "Correct Commissary",
+      "kind": "Company",
+      "query": "(\"Correct Commissary\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "ivgc",
+      "name": "Imperial Valley Gateway Center LLC",
+      "kind": "Company",
+      "query": "(\"Imperial Valley Gateway Center LLC\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "trinity",
+      "name": "Trinity Services",
+      "kind": "Company",
+      "query": "(\"Trinity Services\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-enproveracorp",
+      "name": "Enprovera Corp",
+      "kind": "Company",
+      "query": "(\"Enprovera Corp\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-fraudinc",
+      "name": "Fraud Inc",
+      "kind": "Company",
+      "query": "(\"Fraud Inc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-aisolutions87llc",
+      "name": "Ai Solutions 87 Llc",
+      "kind": "Company",
+      "query": "(\"Ai Solutions 87 Llc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-gravitasprofessionalservicesllc",
+      "name": "Gravitas Professional Services, Llc",
+      "kind": "Company",
+      "query": "(\"Gravitas Professional Services, Llc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-sosinternationalllc",
+      "name": "Sos International Llc",
+      "kind": "Company",
+      "query": "(\"SOS International\" OR \"SOSi\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-gssgovernmentsupportservicesllc",
+      "name": "Gss - Government Support Services Llc",
+      "kind": "Company",
+      "query": "(\"Government Support Services\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-bluehawkllc",
+      "name": "Bluehawk Llc",
+      "kind": "Company",
+      "query": "(\"Bluehawk Llc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-responseaisolutionsllc",
+      "name": "Response Ai Solutions, Llc",
+      "kind": "Company",
+      "query": "(\"Response Ai Solutions, Llc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-nationalprotectiveservicesllc",
+      "name": "National Protective Services, Llc",
+      "kind": "Company",
+      "query": "(\"National Protective Services, Llc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-constellationinc",
+      "name": "Constellation Inc",
+      "kind": "Company",
+      "query": "(\"Constellation Inc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-capgeminigovernmentsolutionsllc",
+      "name": "Capgemini Government Solutions Llc",
+      "kind": "Company",
+      "query": "(\"Capgemini Government Solutions\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-omniplexworldservicescorporation",
+      "name": "Omniplex World Services Corporation",
+      "kind": "Company",
+      "query": "(\"Omniplex World Services\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-globalrecoverygroupllc",
+      "name": "Global Recovery Group, Llc",
+      "kind": "Company",
+      "query": "(\"Global Recovery Group\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-akiratechnologiesinc",
+      "name": "Akira Technologies Inc.",
+      "kind": "Company",
+      "query": "(\"Akira Technologies\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-govplacellc",
+      "name": "Govplace, Llc",
+      "kind": "Company",
+      "query": "(\"Govplace, Llc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-allpointslogisticsllc",
+      "name": "All Points Logistics, Llc",
+      "kind": "Company",
+      "query": "(\"All Points Logistics, Llc\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "No usable indexed results",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-amiverollc",
+      "name": "Amivero LLC",
+      "kind": "Company",
+      "query": "(\"Amivero LLC\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-guidehouse",
+      "name": "Guidehouse",
+      "kind": "Company",
+      "query": "(\"Guidehouse\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-carahsoft",
+      "name": "Carahsoft",
+      "kind": "Company",
+      "query": "(\"Carahsoft\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-zignallabs",
+      "name": "Zignal Labs",
+      "kind": "Company",
+      "query": "(\"Zignal Labs\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-enterprisetechnologysolutions",
+      "name": "Enterprise Technology Solutions",
+      "kind": "Company",
+      "query": "(\"Enterprise Technology Solutions\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-shadowdragon",
+      "name": "ShadowDragon",
+      "kind": "Company",
+      "query": "(\"ShadowDragon\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-skopenow",
+      "name": "Skopenow",
+      "kind": "Company",
+      "query": "(\"Skopenow\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-barbaricum",
+      "name": "Barbaricum",
+      "kind": "Company",
+      "query": "(\"Barbaricum\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    },
+    {
+      "node_id": "co-ahtnaglobalservices",
+      "name": "Ahtna Global Services",
+      "kind": "Company",
+      "query": "(\"Ahtna Global Services\") \"Jeffrey Epstein\" (EFTA OR \"Epstein files\")",
+      "returned_indexed_results": "Yes",
+      "screen_date": "2026-12-26",
+      "disposition": "No verified direct relationship in reviewed indexed results",
+      "reference": "",
+      "limitation": "Returned hits, if any, did not establish a direct relationship; identity and coverage not guaranteed."
+    }
+  ],
+  "closeout": [
+    {
+      "task": "Baseline company/person screen",
+      "result": "86 individually queried; initial 14-person index screen retained",
+      "residual": "Indexed results only, not every released document."
+    },
+    {
+      "task": "Apollo latest dated schedule",
+      "result": "September 2026 Allied loan row recovered; previous snapshot retained",
+      "residual": "Amentum later position unknown; SEC original not downloaded."
+    },
+    {
+      "task": "Palantir / Honeycomb",
+      "result": "Discussion and marketing evidence indexed, historical transfer ledger retained",
+      "residual": "Direct share purchase and fund look-through unverified."
+    },
+    {
+      "task": "Carbyne / Axon",
+      "result": "Acquisition and subsequent ICE award sourced; attributed stock denial recorded",
+      "residual": "No verified indirect estate interest or payout; no procurement fund trace."
+    },
+    {
+      "task": "AdFin",
+      "result": "Closing schedules and internal snapshot separated; attempted bank document retrieval",
+      "residual": "Bank exhibit originals still inaccessible; no duplicate or inferred amounts."
+    },
+    {
+      "task": "Private security / namesakes",
+      "result": "Historical Wackenhut service evidence retained; false positives, posthumous references and identity exclusions separated",
+      "residual": "Underlying invoices and redacted original scans not acquired."
+    },
+    {
+      "task": "Financial accounting",
+      "result": "Cash transfers, cumulative funding, valuation, cost and loan par kept separate",
+      "residual": "No aggregate cross-network dollar total or causal fatality attribution."
+    },
+    {
+      "task": "Publication package",
+      "result": "Static archive, reference integrity, JavaScript syntax and simulated DOM checks passed",
+      "residual": "Chromium binary unavailable; visual and live deployment checks pending user upload."
     }
   ]
 }

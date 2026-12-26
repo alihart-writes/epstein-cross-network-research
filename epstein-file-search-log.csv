@@ -11,3 +11,21 @@ Palmer Luckey,No verified direct match in reviewed results,,Social media claims 
 GEO Group,No verified direct business match in reviewed results,,Separate congressional discussion and shared financier paths.
 Securus / Global Crossing Airlines,No verified direct match in reviewed results,,Prior financial context retained.
 Carahsoft / PenLink / ShadowDragon,No verified direct match in reviewed results,,Search not exhaustive.
+Thomson Reuters / Tom Glocer / Seed,Reported sale talks; same-round AdFin purchaser,EFTA02413562; EFTA02412656; EFTA00738234; EFTA00289560,Separate former CEO private investment from TRSS corporate contract.
+Reed Elsevier / RELX,Planned meeting only,EFTA02413562,Confirm whether meeting occurred; no deal evidence.
+AdFin / Southern Trust,Stock schedule and internal investment entry,EFTA00289560; EFTA00811948,"Reconcile counterpart signatures, bank records EFTA01284188, EFTA01285161, EFTA01285806 (index-only)."
+Axon / Carbyne,Completed later acquisition; ICE award,AXON-Q2; AXON-ICE,Identify ownership at closing; estate proceeds unverified.
+Clearview AI,Indirect Thiel investment; 2024 news briefing not direct tie,NYT-CLEAR; EFTA01656051,Do not confuse news mention or Thiel investment with Epstein investment.
+Platinum Equity / Oak Hill,Identity collision — exclude pending identity proof,ODN-COURT; OAK-HILL-SEC,Separate Jeffrey Epstein served as Oak Hill adviser 2011–14; court role fits other person.
+Wackenhut additional supervision records,Corroborated 2009 security services,EFTA01625438,Retrieve original redacted supervision pages and contract payment records.
+Internal portfolio snapshot,"Valar, Honeycomb, Reporty, AdFin, preferred bank securities",EFTA00811948,Reconcile dated positions with bank transactions; no Palantir position identified in this specific report.
+H.I.G. Capital / American Securities / Securus,No verified relevant tie from targeted results,,Similar surnames or unrelated results excluded.
+Aramark,Unrelated litigation in expert biography exhibit,EFTA00601577,No direct relationship established.
+Barbaricum,No verified relevant tie found in reviewed searches,,Newsletter and OCR spelling not proof of entity relationship.
+Apollo Debt Solutions BDC September 2026 schedule,Allied Universal loan confirmed in filing mirror; Amentum exact name not found,ADS-26; ADS-26-SEC,Retain time-specific values; original SEC download and later positions not verified.
+Honeycomb / Fiszel / Palantir presentation,Historic private investment claim; fund holdings unverified,EFTA00803491; EFTA00803507,Acquire dated fund statements if available.
+Carbyne estate ownership at Axon acquisition,Attributed CEO statement; indirect distribution unresolved,CARBYNE-FORBES; AXON-Q2; EFTA00588812,Do not infer proceeds; cap table and partnership distributions required.
+MTC / Hininger / GEO / LaSalle,Unrelated posthumous congressional hearing listing,EFTA00150682,Exclude as direct evidence.
+Talton Communications,OCR false positive in unrelated form; no contractor entity established,Not reproduced (unrelated sensitive record),Exclude; no graph edge.
+AdFin bank record IDs,Discovery index only; document retrieval failed,EFTA01284188; EFTA01285161; EFTA01285806,No ledger rows added; seek released redacted underlying records.
+All baseline company and person nodes (86),Targeted indexed name and alias queries logged; not full corpus,epstein-baseline-screen.csv,"No-match results are limited to returned indexed results, not exoneration."

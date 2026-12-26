@@ -1,0 +1,11 @@
+﻿date,holder,asset,measure,amount_usd,bates,source,limitation
+2013-04-10,Southern Trust,AdFin,Listed share purchase price,499999.94,EFTA00289584,https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html,"1,142,857 shares; no audited settlement"
+2013-04-10,Tom Glocer,AdFin,Listed share purchase price,99999.81,EFTA00289584,https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html,"228,571 shares; personal, not Thomson Reuters investment"
+2013-07-23,Southern Trust,AdFin,Listed share purchase price,124999.87,EFTA00289585,https://tommycarstensen.com/epstein/data/documents/set9/00289/EFTA00289560.html,"285,714 shares; option terms excluded"
+2019-01-31,Epstein-related portfolio,AdFin,Internal investment amount,875000,EFTA00811953,https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html,Not additive to share purchase amounts
+2019-01-31,Epstein-related portfolio,Reporty via Ergo,Internal investment amount,1000000,EFTA00811953,https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html,Not additive to wire instruction or testimony
+2019-01-31,Southern Trust,Valar Global Fund II,Cumulative funded amount,14250000,EFTA00811953,https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html,Not additive to partial transfer ledger
+2019-01-31,Southern Trust,Valar Global Fund III,Cumulative funded amount,23500000,EFTA00811953,https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html,Not additive to partial transfer ledger
+2019-01-31,Southern Trust,Honeycomb,Internal carrying value,49101108,EFTA00811952–53,https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html,Not gross wires; no Palantir allocation established
+2019-01-31,Southern Trust,Bank of America preferred,Reported acquisition cost,1000000,EFTA00811950–51,https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html,Not necessarily primary issuance or bank funding
+2019-01-31,Southern Trust,Bank of America preferred,Internal carrying value,972600,EFTA00811950–51,https://tommycarstensen.com/epstein/data/documents/set9/00811/EFTA00811948.html,Same holding as prior cost row; do not sum

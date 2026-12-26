@@ -1,0 +1,23 @@
+# Tranche 4 — corporate finance and dated investment records
+26 December 2026 | The Autonomous Archive
+
+## Strongest new material
+- **AdFin / Glocer:** EFTA00289560, Exhibit A pp. 25–26 (EFTA00289584–85). 10 April 2013 closing schedule lists Southern Trust 1,142,857 shares at $499,999.94 and Tom Glocer 228,571 shares at $99,999.81; 23 July schedule lists Southern Trust 285,714 shares at $124,999.87. Combined listed Southern Trust purchase prices $624,999.81, not verified settlement. January 2019 internal valuation EFTA00811948 lists AdFin at $875,000; reconcile dates, trust vehicles and bank entries, not additive. 2013 launch announcement identifies Glocer as former Thomson Reuters CEO and investor/adviser. His personal investment is not a Thomson Reuters or TRSS investment.
+- **Bly / Reuters / RELX:** EFTA02413562 (June 2 2010) reports a meeting with Thomson Reuters and a planned meeting with Reed Elsevier; EFTA02412656 (June 15–16) reports talks with Founders Fund and a forthcoming Glocer meeting. EFTA00738234 (July 13) reports Bly's meeting with Glocer and potential sale; no completed sale established. EFTA00659997 and EFTA01975786 corroborate a debt relationship with Epstein. Thomson Reuters was Glocer's employer in 2010; Reed Elsevier renamed RELX in 2015. Distinguish parent and enforcement-focused subsidiaries; no direct Epstein funding or contact established.
+- **Carbyne / Axon:** Axon's June 2026 financial reporting states it acquired the remaining 89.3% of Carbyne on February 18, 2026, with $551.7M net cash paid and $563.2M incremental consideration. These are different measures, not additive. USAspending documents a subsequent ICE award to Axon (70CMSW26FR0000045). No evidence of estate ownership at acquisition, estate payout, or Carbyne involvement in that award. Add Axon as supplementary procurement context only.
+- **Clearview AI:** Thiel spokesperson's 2020 statement reported $200k in 2017 funding converted into equity in 2019. The indirect Thiel–Clearview–HSI path does not establish any Epstein or Valar money flowed to Clearview. A 2024 news briefing within the released corpus is posthumous context, not business contact.
+- **Wackenhut:** EFTA01625438 contains contemporaneous corrections supervision documentation at EFTA01625544–45 corroborating private security. Historic contract and expense evidence retained; no personal or operational details reproduced.
+
+## Financial reconciliation
+EFTA00811948 dated 31 January 2019 provides the following internal accounting snapshots: Valar Fund II $14.25M funded versus $15M commitment; Fund III $23.5M funded versus $25M commitment; sum funded amounts $37.75M versus $40M commitments at the snapshot date. Prior $28.8M bank exhibit subset is not an additional amount, and its dates differ. Honeycomb $49,101,108 carrying value vs $53M gross exhibit transfers through March 2019, no look-through to Palantir. Reporty via Ergo $1M recorded investment corroborates wire instruction but is not additive to Kahn testimony. Southern Trust Bank of America preferred security $1M cost and $972,600 carrying value, also distinct measures. Haze Trust held JPMorgan Chase preferred securities according to the portfolio; OCR columns too unclear to report the amount.
+
+## Identity and exclusion
+Delaware Chancery opinion in ODN Holding describes advisor Jeffrey Epstein considering sale options to Platinum Equity. SEC Twilio 2018 proxy identifies a different Jeffrey Epstein, former Oracle CFO, as Oak Hill senior advisor in the same years. The context fits the other person; no criminal Epstein/Platinum Equity edge added. Aramark appears in unrelated litigation list; posthumous Clearview news mention not direct connection. Search gaps remain.
+
+## Priority acquisitions
+1. Original redacted AdFin closing exhibits, bank rows EFTA01284188 / EFTA01285161 / EFTA01285806 (index only, not independently confirmed); reconcile settlement and trust vehicles.
+2. Carbyne cap table at acquisition and distributions, if public or lawfully furnished.
+3. Verify Valar and Honeycomb funding and positions against original exhibits. No direct Palantir share purchase confirmed.
+4. Complete name/alias screening of tracker companies and people; original DOJ scans remain outstanding where age-gated. Recheck current contract scope and entity continuity before public use.
+
+This tranche uses indexed public released-file OCR, official corporate and federal sources, and clearly labeled reporting. No name appearance, corporate acquisition, co-investment or historic relationship is evidence of participation in Epstein's crimes or responsibility for any fatality.
