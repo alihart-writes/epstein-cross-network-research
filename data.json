@@ -790,6 +790,97 @@
       "kind": "Person",
       "sector": "Epstein records",
       "desc": "Added for cross-network research; see individual evidence records."
+    },
+    {
+      "id": "stc",
+      "name": "Southern Trust Company, Inc.",
+      "kind": "Company",
+      "sector": "Epstein records",
+      "desc": "Epstein-controlled entity identified in NYDFS and Senate records."
+    },
+    {
+      "id": "vf2",
+      "name": "Valar Global Fund II LP",
+      "kind": "Company",
+      "sector": "Epstein records",
+      "desc": "Distinct investment fund with historical commitment and listed wire transfers."
+    },
+    {
+      "id": "vf3",
+      "name": "Valar Global Fund III LP",
+      "kind": "Company",
+      "sector": "Epstein records",
+      "desc": "Distinct investment fund with historical commitment and listed wire transfers."
+    },
+    {
+      "id": "ftc",
+      "name": "Financial Trust Company, Inc.",
+      "kind": "Company",
+      "sector": "Epstein records",
+      "desc": "Epstein-owned entity in Apollo IPO review."
+    },
+    {
+      "id": "sfl",
+      "name": "Southern Financial LLC",
+      "kind": "Company",
+      "sector": "Epstein records",
+      "desc": "Epstein-affiliated entity identified in 2021 review; distinct from Southern Trust."
+    },
+    {
+      "id": "apo",
+      "name": "Apollo Global Management",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Public alternative asset manager; not synonymous with any Apollo-managed fund or Apollo International Security."
+    },
+    {
+      "id": "acm",
+      "name": "Apollo Credit Management, LLC",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Apollo affiliate and adviser to Apollo Debt Solutions BDC."
+    },
+    {
+      "id": "ads",
+      "name": "Apollo Debt Solutions BDC",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Distinct externally managed investment company formed December 2020."
+    },
+    {
+      "id": "alliedhold",
+      "name": "Allied Universal Holdco LLC",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Exact debtor name in ADS schedule, listed under Allied Universal."
+    },
+    {
+      "id": "amenthold",
+      "name": "Amentum Holdings, Inc.",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Public holding company formerly Amazon Holdco Inc.; distinct from Amentum Services."
+    },
+    {
+      "id": "barc",
+      "name": "Barclays Bank PLC",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Named 2017 GEO co-syndication agent; distinct from individual executive."
+    },
+    {
+      "id": "staley",
+      "name": "James Edward (Jes) Staley",
+      "kind": "Person",
+      "sector": "Epstein records",
+      "desc": "Former Barclays CEO; FCA final outcome in 2025."
+    },
+    {
+      "id": "dbtca",
+      "name": "Deutsche Bank Trust Company Americas",
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "desc": "Deutsche Bank subsidiary, named security trustee in 2021 GlobalX lease."
     }
   ],
   "edges": [
@@ -811,14 +902,17 @@
       "id": "E02",
       "a": "ep",
       "b": "valar",
-      "relationship": "Reported fund investment",
+      "relationship": "Reported aggregate investment / commitments",
       "period": "2015–2016",
       "basis": "News reporting",
-      "amount": "$40M reported investment",
-      "description": "The New York Times reported an investment into two funds managed by Valar Ventures, citing estate financial analysis and a firm spokesperson.",
-      "limit": "Underlying estate analysis was not independently obtained; this is not an investment in Palantir or Founders Fund.",
+      "amount": "$40M reported aggregate; separately documented $40M commitments",
+      "description": "Initial reporting identifies two Valar funds. Mirrored capital call notices identify $15M Fund II and $25M Fund III commitments. See E20–E23 and the transaction register.",
+      "limit": "Commitments are not cash paid. Exhibit B lists $28.8M transfers in this reviewed subset; do not add this amount to $40M. No Palantir or Founders Fund transfer established.",
       "refs": [
-        "NYT"
+        "NYT",
+        "CALL-II",
+        "CALL-III",
+        "EXB"
       ]
     },
     {
@@ -830,9 +924,10 @@
       "basis": "News reporting",
       "amount": "",
       "description": "The same reporting identifies Thiel as a co-founder of Valar Ventures.",
-      "limit": "A co-founder relationship is not evidence of a personal receipt of the investment.",
+      "limit": "Fund III memorandum names Thiel among founding partners; no evidence of direct personal receipt of these wires.",
       "refs": [
-        "NYT"
+        "NYT",
+        "PPM"
       ]
     },
     {
@@ -959,10 +1054,11 @@
       "period": "2012–2017",
       "basis": "Congressional staff report",
       "amount": "Approx. $170M reported transfers",
-      "description": "Senate Finance staff reports transfers from Black-controlled accounts to Epstein-controlled entities.",
-      "limit": "Amounts are staff findings; no evidence the transfers financed detention contractors.",
+      "description": "Senate Finance staff reports approximately $170M of wires from Black-controlled accounts to Epstein-controlled entities; Dechert separately reported $158M in fees for work 2012–2017.",
+      "limit": "Different source definitions and amounts; not reconciled transaction by transaction and not additive. Dechert was retained for Apollo committee review; no detention-contractor trace.",
       "refs": [
-        "SEN"
+        "SEN",
+        "DECHERT"
       ]
     },
     {
@@ -974,7 +1070,7 @@
       "basis": "Primary consent order",
       "amount": "",
       "description": "NYDFS describes Deutsche Bank’s relationship with Epstein and related entities and finds compliance failures.",
-      "limit": "This is contextual: no detention-contractor credit bridge established here.",
+      "limit": "The 2020 consent order concerned the Epstein-related banking relationship; E34–E35 separately document a later GlobalX lease security-trustee relationship through DBTCA.",
       "refs": [
         "DFS"
       ]
@@ -1033,6 +1129,412 @@
       "limit": "Round size is not the fund contribution; no Epstein investment identified.",
       "refs": [
         "BASE-R076"
+      ]
+    },
+    {
+      "id": "E18",
+      "a": "ep",
+      "b": "thiel",
+      "relationship": "Correspondence about scheduling",
+      "period": "2014–2017 selected documents",
+      "basis": "Released records / mirror",
+      "amount": "",
+      "description": "Four dated email chains show correspondence about arranging contact.",
+      "limit": "Mirrored text, original DOJ PDFs age-gated; does not prove attendance or misconduct.",
+      "refs": [
+        "EMAIL14",
+        "EMAIL15",
+        "EMAIL16",
+        "EMAIL17"
+      ]
+    },
+    {
+      "id": "E19",
+      "a": "ep",
+      "b": "stc",
+      "relationship": "Controlled entity",
+      "period": "2013–2018 banking; Senate review 2026",
+      "basis": "Regulatory / congressional records",
+      "amount": "",
+      "description": "NYDFS identifies Southern Trust in Epstein onboarding; Senate staff describes Epstein-controlled accounts.",
+      "limit": "Ownership/control is not interchangeable with other Southern-named entities.",
+      "refs": [
+        "DFS",
+        "SEN"
+      ]
+    },
+    {
+      "id": "E20",
+      "a": "stc",
+      "b": "vf2",
+      "relationship": "Fund II capital commitment",
+      "period": "2015-03-27 notice",
+      "basis": "Released capital call / mirror",
+      "amount": "$15M commitment",
+      "description": "Capital call names Southern Trust and $15M total commitment, including $3.75M projected contributions by April 10, 2015 after requested call.",
+      "limit": "Call notice is not proof of payment; do not add the commitment to exhibit transfers.",
+      "refs": [
+        "CALL-II"
+      ]
+    },
+    {
+      "id": "E21",
+      "a": "stc",
+      "b": "vf2",
+      "relationship": "Listed wire transfers",
+      "period": "2015-01-21 to 2015-09-24",
+      "basis": "Released bank exhibit / mirror",
+      "amount": "$6.3M • 5 listed transfers",
+      "description": "Exhibit B itemizes five Southern Trust payments to Valar Global Fund II LP. See transaction register for dates and bank Bates IDs.",
+      "limit": "Partial exhibit; not full account history; not a direct personal payment to Thiel.",
+      "refs": [
+        "EXB",
+        "EXB-DOJ"
+      ]
+    },
+    {
+      "id": "E22",
+      "a": "stc",
+      "b": "vf3",
+      "relationship": "Fund III capital commitment",
+      "period": "2017-07-20 notice",
+      "basis": "Released capital call / mirror",
+      "amount": "$25M commitment",
+      "description": "Capital call dated July 20 2017 names Southern Trust and $25M commitment; $15M projected cumulative contributions after the call.",
+      "limit": "Call and cumulative balance are not additive to wire ledger; original not independently downloaded.",
+      "refs": [
+        "CALL-III"
+      ]
+    },
+    {
+      "id": "E23",
+      "a": "stc",
+      "b": "vf3",
+      "relationship": "Listed wire transfers",
+      "period": "2016-06-23 to 2019-04-17",
+      "basis": "Released bank exhibit / mirror",
+      "amount": "$22.5M • 11 listed transfers",
+      "description": "Exhibit B itemizes eleven Southern Trust payments to Valar Global Fund III LP.",
+      "limit": "Partial exhibit; not full account history or direct personal payment.",
+      "refs": [
+        "EXB",
+        "EXB-DOJ"
+      ]
+    },
+    {
+      "id": "E24",
+      "a": "valar",
+      "b": "vf2",
+      "relationship": "Fund affiliation",
+      "period": "2015 capital call",
+      "basis": "Released capital call / mirror",
+      "amount": "",
+      "description": "The Fund II notice identifies Valar Ventures Management LLC.",
+      "limit": "Group-level affiliation, not identity or a cash flow.",
+      "refs": [
+        "CALL-II"
+      ]
+    },
+    {
+      "id": "E25",
+      "a": "valar",
+      "b": "vf3",
+      "relationship": "Fund management affiliation",
+      "period": "Fund III memorandum",
+      "basis": "Released record / mirror",
+      "amount": "",
+      "description": "Fund III memorandum identifies Valar Ventures LLC as management company and GP III LLC as general partner.",
+      "limit": "Distinct entities and roles; no investment in Palantir established.",
+      "refs": [
+        "PPM"
+      ]
+    },
+    {
+      "id": "E26",
+      "a": "ep",
+      "b": "ftc",
+      "relationship": "Owned entity",
+      "period": "2011; 2021 review",
+      "basis": "Company-commissioned review filed with SEC",
+      "amount": "",
+      "description": "Dechert identifies Financial Trust Company as owned by Epstein.",
+      "limit": "Company-commissioned review, not court adjudication.",
+      "refs": [
+        "DECHERT"
+      ]
+    },
+    {
+      "id": "E27",
+      "a": "ftc",
+      "b": "apo",
+      "relationship": "IPO share purchase",
+      "period": "March 2011",
+      "basis": "Company-commissioned review filed with SEC",
+      "amount": "263,257 shares",
+      "description": "Dechert reports a Financial Trust Company directed-share IPO purchase.",
+      "limit": "Apollo stock is not an Apollo-managed fund. Review reports no evidence of an Epstein investment in an Apollo-managed fund or retention of Epstein by Apollo.",
+      "refs": [
+        "DECHERT"
+      ]
+    },
+    {
+      "id": "E28",
+      "a": "ftc",
+      "b": "sfl",
+      "relationship": "Reported share transfer",
+      "period": "2013",
+      "basis": "Company-commissioned review filed with SEC",
+      "amount": "263,257 shares referenced",
+      "description": "Dechert says the Apollo shares appear transferred to Southern Financial and held through at least Sept 2019.",
+      "limit": "Same shares as E27; no double counting or claim of current estate holdings.",
+      "refs": [
+        "DECHERT"
+      ]
+    },
+    {
+      "id": "E29",
+      "a": "black",
+      "b": "apo",
+      "relationship": "Historical founder / CEO",
+      "period": "Through 2021 leadership change",
+      "basis": "SEC filing / company review",
+      "amount": "",
+      "description": "Leon Black co-founded and led Apollo; its 2021 filing describes the review and CEO succession.",
+      "limit": "Individual and firm distinct; Black’s personal payments cannot be attributed to Apollo.",
+      "refs": [
+        "APO-10Q",
+        "DECHERT"
+      ]
+    },
+    {
+      "id": "E30",
+      "a": "apo",
+      "b": "acm",
+      "relationship": "Adviser affiliation",
+      "period": "2026-09-30 disclosure",
+      "basis": "Primary SEC filing",
+      "amount": "",
+      "description": "Apollo Credit Management is identified as an Apollo Global Management affiliate.",
+      "limit": "Affiliation does not establish that Apollo itself owns each BDC asset.",
+      "refs": [
+        "ADS-26"
+      ]
+    },
+    {
+      "id": "E31",
+      "a": "acm",
+      "b": "ads",
+      "relationship": "Investment adviser",
+      "period": "2026-09-30 disclosure",
+      "basis": "Primary SEC filing",
+      "amount": "",
+      "description": "Apollo Credit Management provides investment advisory services to Apollo Debt Solutions BDC.",
+      "limit": "BDC is a distinct vehicle formed in December 2020, after Epstein died; no Epstein investment established.",
+      "refs": [
+        "ADS-26"
+      ]
+    },
+    {
+      "id": "E32",
+      "a": "ads",
+      "b": "alliedhold",
+      "relationship": "First-lien secured debt holding",
+      "period": "2025-09-30 snapshot",
+      "basis": "Primary SEC filing",
+      "amount": "$58M par; $57.928M cost; $58.284M fair value",
+      "description": "Schedule lists Allied Universal Holdco LLC term loan maturing Aug 20 2032. Figures are in thousands converted to dollars.",
+      "limit": "Portfolio snapshot, not necessarily original lender or current holding. No traced Epstein-origin funds.",
+      "refs": [
+        "ADS-25"
+      ]
+    },
+    {
+      "id": "E33",
+      "a": "alliedhold",
+      "b": "allied",
+      "relationship": "Named group debtor",
+      "period": "2025-09-30 snapshot",
+      "basis": "Primary SEC filing",
+      "amount": "",
+      "description": "BDC schedule lists the exact debtor Allied Universal Holdco LLC under Allied Universal.",
+      "limit": "Group label does not prove a funding flow to subsidiary contracts.",
+      "refs": [
+        "ADS-25"
+      ]
+    },
+    {
+      "id": "E34",
+      "a": "db",
+      "b": "dbtca",
+      "relationship": "Corporate subsidiary",
+      "period": "Regulator institutional profile",
+      "basis": "Regulator record",
+      "amount": "",
+      "description": "NYDFS identifies DBTCA as indirectly wholly owned by Deutsche Bank AG via its holding company.",
+      "limit": "Separate legal entities; not proof that the same banking accounts were involved.",
+      "refs": [
+        "DB-SUB"
+      ]
+    },
+    {
+      "id": "E35",
+      "a": "dbtca",
+      "b": "globalx",
+      "relationship": "Aircraft lease security trustee",
+      "period": "2021-06-30",
+      "basis": "Primary SEC filing",
+      "amount": "",
+      "description": "Executed GlobalX lease names DBTCA as security trustee and operating bank; lessor’s lease rights were assigned as collateral.",
+      "limit": "Trustee is not the airline lender or operator; no evidence of Epstein funds or the aircraft’s use in deportation.",
+      "refs": [
+        "GLX"
+      ]
+    },
+    {
+      "id": "E36",
+      "a": "ep",
+      "b": "staley",
+      "relationship": "Personal / banking relationship",
+      "period": "FCA outcome July 2025",
+      "basis": "Regulatory final outcome",
+      "amount": "",
+      "description": "FCA final outcome states tribunal upheld Staley’s ban for misleading statements about relationship and last contact.",
+      "limit": "Specific regulatory finding against Staley; not a finding of misconduct by GEO or Barclays in this lending context.",
+      "refs": [
+        "FCA",
+        "TRIB"
+      ]
+    },
+    {
+      "id": "E37",
+      "a": "staley",
+      "b": "barc",
+      "relationship": "Former CEO",
+      "period": "Dec 2015–Oct 2021",
+      "basis": "Regulator record",
+      "amount": "",
+      "description": "FCA identifies Staley as former Barclays CEO and provides regulated role dates.",
+      "limit": "Corporate role is not evidence of participation in specific financing decisions.",
+      "refs": [
+        "FCA",
+        "FCA-N"
+      ]
+    },
+    {
+      "id": "E38",
+      "a": "barc",
+      "b": "geo",
+      "relationship": "Historical credit syndication",
+      "period": "2017-03-23",
+      "basis": "Primary SEC filing",
+      "amount": "",
+      "description": "GEO credit agreement lists Barclays Bank PLC among co-syndication agents.",
+      "limit": "No proof Staley personally participated or that Epstein funds were involved. Barclays was not shown as Epstein’s bank in this record.",
+      "refs": [
+        "SEC-G",
+        "TRIB"
+      ]
+    },
+    {
+      "id": "E39",
+      "a": "jpm",
+      "b": "amenthold",
+      "relationship": "Administrative agent; credit agreement",
+      "period": "2024-09-27; amended 2026-04-24",
+      "basis": "Primary SEC filing",
+      "amount": "2026 facility: $1.4B Term A + $1.591B Term B + $1B revolver capacity",
+      "description": "Amentum FY2026 debt note and first amendment identify JPMorgan as administrative agent for syndicate.",
+      "limit": "Facility-wide amounts, not JPMorgan-specific lending or disbursement. No traced Epstein-origin funds.",
+      "refs": [
+        "AMT-26",
+        "AMT-DEBT"
+      ]
+    },
+    {
+      "id": "E40",
+      "a": "amenthold",
+      "b": "ament",
+      "relationship": "Borrower / operating company affiliation",
+      "period": "2026-04-24",
+      "basis": "Primary SEC filing",
+      "amount": "",
+      "description": "The amendment names Amentum Holdings and Amentum Services, Inc. among the term loan borrowers.",
+      "limit": "Distinct corporate legal parties; no proof credit funded any particular ICE contract.",
+      "refs": [
+        "AMT-26"
+      ]
+    },
+    {
+      "id": "E41",
+      "a": "ads",
+      "b": "amenthold",
+      "relationship": "First-lien secured debt holding",
+      "period": "2024-09-30 snapshot",
+      "basis": "Primary SEC filing",
+      "amount": "$5M par; $4.988M cost; $4.991M fair value",
+      "description": "BDC schedule lists Amazon Holdco Inc. under Amentum; 2024 Jacobs 8-K resolves the former legal name as Amentum Holdings, Inc.",
+      "limit": "Historical snapshot; no current holding or Amazon.com connection implied; no Epstein-origin trace.",
+      "refs": [
+        "ADS-24",
+        "AMT-ALIAS"
+      ]
+    },
+    {
+      "id": "E42",
+      "a": "ice",
+      "b": "ament",
+      "relationship": "Contract (tracker R031)",
+      "period": "Mar. 2026",
+      "basis": "Existing archive record",
+      "amount": "",
+      "description": "Existing tracker identifies ICE facility services award to Amentum Services.",
+      "limit": "Original archive record, not here re-audited; no cash-flow linkage from Epstein.",
+      "refs": [
+        "BASE-R031-0",
+        "BASE-R031-1"
+      ]
+    },
+    {
+      "id": "E43",
+      "a": "allied",
+      "b": "g4s",
+      "relationship": "Ownership (tracker R043)",
+      "period": "2021 acquisition",
+      "basis": "Existing archive record",
+      "amount": "",
+      "description": "Existing tracker records Allied Universal acquisition of G4S group; corporate group link to US operations.",
+      "limit": "Ownership affiliation is not a traced transfer to G4S Secure Solutions (USA).",
+      "refs": [
+        "BASE-R043-0",
+        "AUS"
+      ]
+    },
+    {
+      "id": "E44",
+      "a": "ero",
+      "b": "g4s",
+      "relationship": "Contract (tracker R042)",
+      "period": "2026",
+      "basis": "Existing archive record",
+      "amount": "",
+      "description": "Existing tracker records an ERO detainee transportation award to G4S Secure Solutions (USA).",
+      "limit": "No Epstein involvement or funding established.",
+      "refs": [
+        "BASE-R042-0"
+      ]
+    },
+    {
+      "id": "E45",
+      "a": "csi",
+      "b": "globalx",
+      "relationship": "Subcontract (tracker R036)",
+      "period": "Effective Oct. 31, 2026",
+      "basis": "Existing archive record",
+      "amount": "",
+      "description": "Existing tracker records GlobalX subcontract with CSI Aviation.",
+      "limit": "Historical lease does not establish that this leased aircraft was involved in the later subcontract.",
+      "refs": [
+        "BASE-R036-0"
       ]
     }
   ],
@@ -1100,6 +1602,146 @@
     "BASE-R076": [
       "Reuters: Anduril 2025 financing",
       "https://www.reuters.com/business/anduril-secures-305-billion-valuation-latest-fund-raise-2025-06-05/"
+    ],
+    "EXB": [
+      "EFTA00027019–21 • exhibit B, pp. 2–3; Roll Call mirror of released document",
+      "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf"
+    ],
+    "EXB-DOJ": [
+      "DOJ original EFTA00027019 • age-gated; original bytes not inspected",
+      "https://www.justice.gov/epstein/files/DataSet%208/EFTA00027019.pdf"
+    ],
+    "CALL-II": [
+      "EFTA01158019 • Fund II capital call, March 27 2015; mirrored document",
+      "https://exposingepstein.com/file/pdf/1340133"
+    ],
+    "CALL-III": [
+      "EFTA00591792 • Fund III capital call, July 20 2017; OCR mirror",
+      "https://yirah.fi/epstein/en/document/EFTA00591792"
+    ],
+    "PPM": [
+      "EFTA00609489 • Valar Fund III private placement memorandum; mirror",
+      "https://epsteinnetwork.org/d/EFTA00609489.html"
+    ],
+    "EMAIL14": [
+      "EFTA01929207 • April 2014 email chain; mirrored transcription",
+      "https://epsteinexposed.com/documents/efta-efta01929207"
+    ],
+    "EMAIL15": [
+      "EFTA02385020 • June 19 2015 email chain; mirrored transcription",
+      "https://efta.threats.watch/documents/EFTA02385020"
+    ],
+    "EMAIL16": [
+      "EFTA00700504 • April 20 2016 email chain; mirrored transcription",
+      "https://efta.threats.watch/documents/efta00700504"
+    ],
+    "EMAIL17": [
+      "EFTA02561801 • Nov 2017 email chain; mirrored transcription",
+      "https://epsteinnetwork.org/d/EFTA02561801.html"
+    ],
+    "DECHERT": [
+      "Apollo Conflicts Committee review by Dechert, January 22 2021 • SEC Exhibit 99.1, pp. 4, 21–22",
+      "https://www.sec.gov/Archives/edgar/data/1411494/000119312521016405/d118102dex991.htm"
+    ],
+    "APO-10Q": [
+      "Apollo 2021 Q2 10-Q • leadership changes and review",
+      "https://www.sec.gov/Archives/edgar/data/1411494/000141149421000035/apo-20210630.htm"
+    ],
+    "ADS-25": [
+      "Apollo Debt Solutions BDC 2025-09-30 10-Q • schedule of investments (thousands)",
+      "https://www.sec.gov/Archives/edgar/data/1837532/000119312525277723/ck0001837532-20250930.htm"
+    ],
+    "ADS-24": [
+      "Apollo Debt Solutions BDC 2024-09-30 10-Q • schedule of investments (thousands)",
+      "https://www.sec.gov/Archives/edgar/data/1837532/000095017024124223/ck0001837532-20240930.htm"
+    ],
+    "ADS-26": [
+      "Apollo Debt Solutions BDC 2026-09-30 10-Q • Note 1, Organization",
+      "https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm"
+    ],
+    "AMT-26": [
+      "Amentum 2026-04-24 First Amendment • parties; administrative agent",
+      "https://www.sec.gov/Archives/edgar/data/2011286/000201128626000011/exhibit101-1stamendment.htm"
+    ],
+    "AMT-DEBT": [
+      "Amentum FY2026 debt disclosure • amended credit facility",
+      "https://www.sec.gov/Archives/edgar/data/2011286/000162828026075740/R20.htm"
+    ],
+    "AMT-ALIAS": [
+      "Jacobs 2024-09-27 8-K • renamed Amazon Holdco and merger",
+      "https://www.sec.gov/Archives/edgar/data/52988/000119312524228379/d23970d8k.htm"
+    ],
+    "AMT-2024": [
+      "Amentum 2024 debt disclosure • 2020 credit agreement terminated in 2024",
+      "https://www.sec.gov/Archives/edgar/data/2011286/000201128624000072/R21.htm"
+    ],
+    "AUS": [
+      "Allied Universal announcement • G4S acquisition, April 5 2021",
+      "https://www.aus.com/press-releases/allied-universal-acquires-g4s-plc-creating-global-integrated-security-services"
+    ],
+    "FCA": [
+      "FCA final outcome July 2025 • tribunal upheld Staley ban",
+      "https://www.fca.org.uk/news/press-releases/upper-tribunal-upholds-jes-staley-ban"
+    ],
+    "FCA-N": [
+      "FCA 2023 Decision Notice • career dates and findings; final outcome separate",
+      "https://www.fca.org.uk/publication/decision-notices/james-edward-staley-2023.pdf"
+    ],
+    "TRIB": [
+      "Staley v FCA decision • tribunal, June 2025",
+      "https://www.judiciary.uk/wp-content/uploads/2025/06/Staley-v-FCA-decision.pdf"
+    ],
+    "GLX": [
+      "Global Crossing Airlines operating lease, executed 2021-06-30 • SEC exhibit 10.30 cover and security assignment",
+      "https://www.sec.gov/Archives/edgar/data/1846084/000095012321012383/filename3.htm"
+    ],
+    "DB-SUB": [
+      "NYDFS Deutsche Bank Trust Company Americas institutional profile • p. 6",
+      "https://www.dfs.ny.gov/system/files/documents/2021/01/cr12dbt.pdf#page=6"
+    ],
+    "GEO-NEW": [
+      "GEO amended/restated credit agreement, 2026-10-05 • Bank OZK administrative agent; redacted arrangers",
+      "https://www.sec.gov/Archives/edgar/data/923796/000119312526417979/d246793dex101.htm"
+    ],
+    "CORE-NEW": [
+      "CoreCivic 2026-04-10 8-K • Alter Domus administrative agent",
+      "https://www.sec.gov/Archives/edgar/data/1070985/000119312526151239/d77602d8k.htm"
+    ],
+    "BNY": [
+      "Senate Finance letter to BNY Mellon, Jan 15 2026 • investigative request, not adjudication",
+      "https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_bny_mellon_11526pdf.pdf"
+    ],
+    "BNY-CUST": [
+      "SEC no-action correspondence • BNY custodian for third-party religious investor, 200 GEO shares",
+      "https://www.sec.gov/divisions/corpfin/cf-noaction/14a-8/2019/usawestetal031519-14a8.pdf#page=56"
+    ],
+    "COATUE": [
+      "USVI v Estate of Jeffrey Epstein, amended complaint • p. 24; allegations in pleading",
+      "https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/5bceb570-8e45-4645-be03-eb91ec7ea7a5/docketentrydocuments/70f202b5-ccb0-410b-a0ac-16aed48ea5f7#page=24"
+    ],
+    "APOLLO-NAME": [
+      "Allied Universal release • Apollo International Security acquisition, 2016; not Apollo Global Management",
+      "https://www.aus.com/sites/default/files/inline-files/Allied%20Universal%20Acquires%20Apollo%20International.pdf"
+    ],
+    "BASE-R031-0": [
+      "SAM.gov: Camp East Montana procurement notice",
+      "https://sam.gov/workspace/contract/opp/a1100e965db445f3b99e4d615d05aa89/view"
+    ],
+    "BASE-R031-1": [
+      "Amentum award 70CDCR26C00000016",
+      "https://www.highergov.com/contract/70CDCR26C00000016/"
+    ],
+    "BASE-R043-0": [
+      "G4S: 2021 acquisition by Allied Universal, corporate statement",
+      "https://www.g4s.com/-/media/g4s/corporate/indexed-files/files/csr/slavery_and_human_trafficking_statement_2021.pdf#page=1"
+    ],
+    "BASE-R042-0": [
+      "ICE G4S transport task order 70CDCR26FR0000054",
+      "https://govtribe.com/award/federal-contract-award/delivery-order-70cdcr20d00000017-70cdcr26fr0000054"
+    ],
+    "BASE-R036-0": [
+      "Global Crossing Airlines Group filing, master subcontract",
+      "https://www.otcmarkets.com/filing/611928/content#page=2"
     ]
   },
   "baseline": {
@@ -4188,5 +4830,289 @@
       "source": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files",
       "limitation": "Index is non-exhaustive; absence is not exoneration or a full DOJ search."
     }
-  ]
+  ],
+  "transactions": [
+    {
+      "transaction_id": "V001",
+      "date": "2015-01-21",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund II LP",
+      "amount_usd": 150000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0004346",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V002",
+      "date": "2015-02-12",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund II LP",
+      "amount_usd": 900000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0004412",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V003",
+      "date": "2015-03-30",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund II LP",
+      "amount_usd": 2700000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0004487",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V004",
+      "date": "2015-07-24",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund II LP",
+      "amount_usd": 600000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0004790",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V005",
+      "date": "2015-09-24",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund II LP",
+      "amount_usd": 1950000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0004924",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V006",
+      "date": "2016-06-23",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 250000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0005526",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V007",
+      "date": "2016-08-18",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 1250000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0005667",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V008",
+      "date": "2016-12-12",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 3750000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0005932",
+      "exhibit_bates": "EFTA00027020",
+      "pdf_page": 2,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=2",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V009",
+      "date": "2017-04-20",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 3000000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0006240",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V010",
+      "date": "2017-07-24",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 4250000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0006407",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V011",
+      "date": "2017-10-11",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 2250000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0006652",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V012",
+      "date": "2018-01-05",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 1500000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0006901",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V013",
+      "date": "2018-02-15",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 500000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0006985",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V014",
+      "date": "2018-06-01",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 1750000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0007348",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V015",
+      "date": "2019-01-08",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 2500000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0007987",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    },
+    {
+      "transaction_id": "V016",
+      "date": "2019-04-17",
+      "payer": "Southern Trust Company, Inc.",
+      "recipient": "Valar Global Fund III LP",
+      "amount_usd": 1500000,
+      "measure": "Listed wire transfer",
+      "bank_bates": "DB-SDNY-0008222",
+      "exhibit_bates": "EFTA00027021",
+      "pdf_page": 3,
+      "source": "https://media-cdn.rollcall.com/epstein-files/EFTA00027019.pdf#page=3",
+      "status": "Transcribed from released exhibit mirror; underlying bank statement not independently inspected"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "L01",
+      "lead": "Valar Fund IV/V subscription or prospective co-investment",
+      "status": "Hold — no executed investment established",
+      "reason": "Draft subscription and solicitation emails are not accepted subscriptions or settlement records.",
+      "source": "https://efta.threats.watch/documents/efta01016101"
+    },
+    {
+      "id": "L02",
+      "lead": "Coatue Enterprises LLC vs Coatue Management",
+      "status": "Exclude identity inference",
+      "reason": "USVI complaint identifies Coatue Enterprises in connection with Kahn; distinct identity not established as Coatue Management. Do not connect to tech investments by matching the name.",
+      "source": "https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/5bceb570-8e45-4645-be03-eb91ec7ea7a5/docketentrydocuments/70f202b5-ccb0-410b-a0ac-16aed48ea5f7#page=24"
+    },
+    {
+      "id": "L03",
+      "lead": "Apollo International Security vs Apollo Global Management",
+      "status": "Exclude false positive",
+      "reason": "2016 security company acquisition concerns Apollo International, separate from Apollo Global Management.",
+      "source": "https://www.aus.com/sites/default/files/inline-files/Allied%20Universal%20Acquires%20Apollo%20International.pdf"
+    },
+    {
+      "id": "L04",
+      "lead": "BNY Mellon / GEO shares",
+      "status": "Context only — not financing",
+      "reason": "2019 SEC correspondence says BNY served as custodian for a third-party shareholder; no direct GEO credit established. Senate BNY investigation not adjudication.",
+      "source": "https://www.sec.gov/divisions/corpfin/cf-noaction/14a-8/2019/usawestetal031519-14a8.pdf#page=56 | https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_bny_mellon_11526pdf.pdf"
+    },
+    {
+      "id": "L05",
+      "lead": "Current GEO credit facility",
+      "status": "Time-limit historical bank links",
+      "reason": "Oct 2026 agreement names Bank OZK administrative agent, with arranger names redacted. 2017 syndicate is not current lender evidence.",
+      "source": "https://www.sec.gov/Archives/edgar/data/923796/000119312526417979/d246793dex101.htm"
+    },
+    {
+      "id": "L06",
+      "lead": "Current CoreCivic credit facility",
+      "status": "Time-limit historical bank links",
+      "reason": "April 2026 amendment names Alter Domus administrative agent; 2018 lender commitments not automatically current.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1070985/000119312526151239/d77602d8k.htm"
+    },
+    {
+      "id": "L07",
+      "lead": "Current Apollo BDC debt positions",
+      "status": "Pending newer schedule verification",
+      "reason": "2026 organization note verified, but latest Allied/Amentum line items could not be independently recovered. Retain dated 2025 and 2024 snapshots only.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm"
+    },
+    {
+      "id": "L08",
+      "lead": "DOJ original PDFs and underlying bank statements",
+      "status": "Pending primary-byte acquisition",
+      "reason": "DOJ pages redirected to age verification. Use document-numbered mirrors in the interim and retrieve the redacted originals/underlying bank Bates records later.",
+      "source": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00027019.pdf"
+    },
+    {
+      "id": "L09",
+      "lead": "Apollo stock position current ownership",
+      "status": "Unknown",
+      "reason": "Dechert reports purchase in 2011 and apparent holdings through Sept 2019; current estate holdings unestablished. Apollo Debt Solutions BDC was formed in 2020.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1411494/000119312521016405/d118102dex991.htm"
+    },
+    {
+      "id": "L10",
+      "lead": "Black payment figures",
+      "status": "Reconcile source definitions",
+      "reason": "Dechert reported $158M fees; Senate staff roughly $170M transferred. Do not add or assume discrepancy means concealed payments; recover itemized wires.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1411494/000119312521016405/d118102dex991.htm | https://www.finance.senate.gov/wp-content/uploads/2026/11/wyden_wall_street_epstein_report.pdf"
+    }
+  ],
+  "version": "Research tranche 2",
+  "updated": "2026-12-26"
 }
