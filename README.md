@@ -36,3 +36,12 @@ Original source acquisition is incomplete: direct DOJ PDF endpoints were age-gat
 - RESEARCH-TRANCHE-05.md — current findings and explicit residual gaps
 - epstein-baseline-screen.csv — 86 individual baseline queries and dispositions
 - epstein-research-closeout.csv — completed checks and unresolved acquisition gaps
+
+## Party index update
+- All 143 registered entities are alphabetically indexed in the page and in epstein-party-index.csv. Search by name, alias, type, sector or evidence reference; filter A–Z, type and network. Select any party to view its documented immediate relationships, including original tracker records and clearly distinguished cross-check records. This is not an exhaustive index of parties in the released Epstein corpus.
+
+## Investigative workspace design
+- Three-panel layout with searchable A–Z index, switchable network and financial relationship explorer, and evidence dossier. Financial records have scoped path/party or all-record filters, category selection and text search. Only listed exhibit wire rows are rendered as directional payer–recipient relations. Other contexts, reported figures and holdings are not directional funding traces; original tracker and cross-check records may overlap and are never added. Responsive layout stacks panels on smaller screens.
+
+## Diagram-first financial explorer
+The financial flow diagram opens by default. It arranges parties into three research group columns with clickable curved evidence links, separated by category and provenance. Only listed wire transfers have direction markers. Filters, diagram pagination, zoom and fit controls remain available; the full matching record list is expandable below.

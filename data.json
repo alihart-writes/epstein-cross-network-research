@@ -7957,5 +7957,3344 @@
       "result": "Static archive, reference integrity, JavaScript syntax and simulated DOM checks passed",
       "residual": "Chromium binary unavailable; visual and live deployment checks pending user upload."
     }
-  ]
+  ],
+  "partyIndex": [
+    {
+      "party_id": "access",
+      "name": "Access Corrections",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "ice",
+        "keefe"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R053",
+        "R054"
+      ]
+    },
+    {
+      "party_id": "acq",
+      "name": "Acquisition Logistics LLC",
+      "aliases": [
+        "Acquisition Logistics"
+      ],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "Former Camp East Montana contractor.",
+      "cross_record_count": 0,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "army",
+        "camp",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R029",
+        "R030",
+        "R096"
+      ]
+    },
+    {
+      "party_id": "bly",
+      "name": "Adam Bly",
+      "aliases": [],
+      "kind": "Public business figure",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Seed founder identified in released business correspondence.",
+      "cross_record_count": 6,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ep",
+        "ff",
+        "glocer",
+        "relx",
+        "seed",
+        "trparent"
+      ],
+      "cross_record_ids": [
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "adfin",
+      "name": "AdFin Solutions Inc.",
+      "aliases": [
+        "AdFin Solutions",
+        "AdFin"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Digital advertising analytics company; stock purchase agreement lists Southern Trust and Glocer.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ep",
+        "glocer",
+        "stc"
+      ],
+      "cross_record_ids": [
+        "E75",
+        "E76",
+        "E77"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "co-ahtnaglobalservices",
+      "name": "Ahtna Global Services",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 0,
+      "related_party_ids": [],
+      "cross_record_ids": [],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "co-aisolutions87llc",
+      "name": "Ai Solutions 87 Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C003"
+      ]
+    },
+    {
+      "party_id": "akima",
+      "name": "Akima",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Government services corporate group.",
+      "cross_record_count": 0,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "ags",
+        "aip",
+        "nana"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R017",
+        "R018",
+        "R019"
+      ]
+    },
+    {
+      "party_id": "ags",
+      "name": "Akima Global Services",
+      "aliases": [
+        "AGS"
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Security and detention services.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "akima",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R009",
+        "R018"
+      ]
+    },
+    {
+      "party_id": "aip",
+      "name": "Akima Infrastructure Protection",
+      "aliases": [
+        "AIP"
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Protective and detention-management operating company.",
+      "cross_record_count": 0,
+      "baseline_record_count": 4,
+      "related_party_ids": [
+        "akima",
+        "buffalo",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R016",
+        "R017",
+        "R094",
+        "R102"
+      ]
+    },
+    {
+      "party_id": "co-akiratechnologiesinc",
+      "name": "Akira Technologies Inc.",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "cbp"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C027"
+      ]
+    },
+    {
+      "party_id": "karp",
+      "name": "Alexander Karp",
+      "aliases": [
+        "Alex Karp"
+      ],
+      "kind": "Person",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "pal"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R062"
+      ]
+    },
+    {
+      "party_id": "co-allpointslogisticsllc",
+      "name": "All Points Logistics, Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "cbp"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C029"
+      ]
+    },
+    {
+      "party_id": "allied",
+      "name": "Allied Universal",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 3,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "alliedhold",
+        "g4s"
+      ],
+      "cross_record_ids": [
+        "E33",
+        "E43",
+        "E67"
+      ],
+      "baseline_record_ids": [
+        "R043"
+      ]
+    },
+    {
+      "party_id": "alliedhold",
+      "name": "Allied Universal Holdco LLC",
+      "aliases": [
+        "Allied Universal Holdco"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Exact debtor name in ADS schedule, listed under Allied Universal.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ads",
+        "allied"
+      ],
+      "cross_record_ids": [
+        "E32",
+        "E33",
+        "E93"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "amenthold",
+      "name": "Amentum Holdings, Inc.",
+      "aliases": [
+        "Amazon Holdco Inc.",
+        "Amazon Holdco",
+        "Amentum Holdings"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Public holding company formerly Amazon Holdco Inc.; distinct from Amentum Services.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ads",
+        "ament",
+        "jpm"
+      ],
+      "cross_record_ids": [
+        "E39",
+        "E40",
+        "E41"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "ament",
+      "name": "Amentum Services",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "Camp East Montana successor contractor.",
+      "cross_record_count": 2,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "amenthold",
+        "camp",
+        "ice"
+      ],
+      "cross_record_ids": [
+        "E40",
+        "E42"
+      ],
+      "baseline_record_ids": [
+        "R031",
+        "R032"
+      ]
+    },
+    {
+      "party_id": "amer",
+      "name": "Amergis Healthcare Staffing",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R044"
+      ]
+    },
+    {
+      "party_id": "american",
+      "name": "American Securities",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "via"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R057"
+      ]
+    },
+    {
+      "party_id": "elichai",
+      "name": "Amir Elichai",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Carbyne CEO identified in 2018 forwarded introduction.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "carbyne",
+        "stephens"
+      ],
+      "cross_record_ids": [
+        "E57",
+        "E58"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "co-amiverollc",
+      "name": "Amivero LLC",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "co-guidehouse",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C030",
+        "C031"
+      ]
+    },
+    {
+      "party_id": "and",
+      "name": "Anduril Industries",
+      "aliases": [
+        "Anduril"
+      ],
+      "kind": "Company",
+      "sector": "Border infrastructure",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 2,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "cbp",
+        "ff",
+        "luckey",
+        "stephens"
+      ],
+      "cross_record_ids": [
+        "E17",
+        "E60"
+      ],
+      "baseline_record_ids": [
+        "R074",
+        "R075",
+        "R076"
+      ]
+    },
+    {
+      "party_id": "grande",
+      "name": "Anthony L. Grande",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Public corporate compensation disclosure; no contract-specific personal profit is established.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "core"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R026"
+      ]
+    },
+    {
+      "party_id": "acm",
+      "name": "Apollo Credit Management, LLC",
+      "aliases": [
+        "Apollo Credit Management"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Apollo affiliate and adviser to Apollo Debt Solutions BDC.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ads",
+        "apo"
+      ],
+      "cross_record_ids": [
+        "E30",
+        "E31"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "ads",
+      "name": "Apollo Debt Solutions BDC",
+      "aliases": [
+        "ADS",
+        "Apollo Debt Solutions"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Distinct externally managed investment company formed December 2020.",
+      "cross_record_count": 4,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "acm",
+        "alliedhold",
+        "amenthold"
+      ],
+      "cross_record_ids": [
+        "E31",
+        "E32",
+        "E41",
+        "E93"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "apo",
+      "name": "Apollo Global Management",
+      "aliases": [
+        "Apollo Global",
+        "Apollo Global Management Inc."
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Public alternative asset manager; not synonymous with any Apollo-managed fund or Apollo International Security.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "acm",
+        "black",
+        "ftc"
+      ],
+      "cross_record_ids": [
+        "E27",
+        "E29",
+        "E30"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "ara",
+      "name": "Aramark",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "dor"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R047"
+      ]
+    },
+    {
+      "party_id": "agw",
+      "name": "Atterbury Goldberger & Weiss",
+      "aliases": [
+        "Atterbury, Goldberger & Weiss"
+      ],
+      "kind": "Law firm",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Named client in Wackenhut private security contract.",
+      "cross_record_count": 1,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "wack"
+      ],
+      "cross_record_ids": [
+        "E63"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "avelo",
+      "name": "Avelo Airlines",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "csi"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R038"
+      ]
+    },
+    {
+      "party_id": "axon",
+      "name": "Axon Enterprise Inc.",
+      "aliases": [
+        "Axon",
+        "Axon Enterprise"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Additional enforcement-network context; acquired Carbyne in 2026; federal awards to Axon.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "carbyne",
+        "ice"
+      ],
+      "cross_record_ids": [
+        "E82",
+        "E83"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "boa",
+      "name": "Bank of America, N.A.",
+      "aliases": [
+        "BofA",
+        "BOFA",
+        "Bank of America"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Added for cross-network research; see individual evidence records.",
+      "cross_record_count": 4,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "black",
+        "core",
+        "geo",
+        "stc"
+      ],
+      "cross_record_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E90"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "co-barbaricum",
+      "name": "Barbaricum",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C038",
+        "C039"
+      ]
+    },
+    {
+      "party_id": "barc",
+      "name": "Barclays Bank PLC",
+      "aliases": [
+        "Barclays"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Named 2017 GEO co-syndication agent; distinct from individual executive.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "geo",
+        "staley"
+      ],
+      "cross_record_ids": [
+        "E37",
+        "E38"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "bi",
+      "name": "BI Incorporated",
+      "aliases": [
+        "BI Inc."
+      ],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 4,
+      "related_party_ids": [
+        "ero",
+        "geo",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R058",
+        "R059",
+        "R060",
+        "C009"
+      ]
+    },
+    {
+      "party_id": "co-bluehawkllc",
+      "name": "Bluehawk Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C007"
+      ]
+    },
+    {
+      "party_id": "buffalo",
+      "name": "Buffalo Federal Detention Facility",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Dated facility relationship; verify operator and service provider at case date.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "aip",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R094",
+        "R095"
+      ]
+    },
+    {
+      "party_id": "caci",
+      "name": "CACI",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "hsi"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R071"
+      ]
+    },
+    {
+      "party_id": "camp",
+      "name": "Camp East Montana",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "El Paso detention facility, included for a documented vendor chain.",
+      "cross_record_count": 0,
+      "baseline_record_count": 5,
+      "related_party_ids": [
+        "acq",
+        "ament",
+        "dmg",
+        "ice",
+        "loyal"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R028",
+        "R030",
+        "R032",
+        "R033",
+        "R034"
+      ]
+    },
+    {
+      "party_id": "co-capgeminigovernmentsolutionsllc",
+      "name": "Capgemini Government Solutions Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C012"
+      ]
+    },
+    {
+      "party_id": "co-carahsoft",
+      "name": "Carahsoft",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "co-zignallabs",
+        "hsi"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C032",
+        "C033"
+      ]
+    },
+    {
+      "party_id": "carbyne",
+      "name": "Carbyne (formerly Reporty)",
+      "aliases": [
+        "Reporty",
+        "Reporty Homeland Security",
+        "Carbyne"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Emergency communications company; investment identified by Kahn testimony.",
+      "cross_record_count": 6,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "axon",
+        "elichai",
+        "ep",
+        "ergo",
+        "ff"
+      ],
+      "cross_record_ids": [
+        "E53",
+        "E55",
+        "E57",
+        "E62",
+        "E82",
+        "E89"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "clear",
+      "name": "Clearview AI",
+      "aliases": [
+        "Clearview"
+      ],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 2,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "hsi",
+        "thiel"
+      ],
+      "cross_record_ids": [
+        "E84",
+        "E85"
+      ],
+      "baseline_record_ids": [
+        "R073"
+      ]
+    },
+    {
+      "party_id": "co-constellationinc",
+      "name": "Constellation Inc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C011"
+      ]
+    },
+    {
+      "party_id": "core",
+      "name": "CoreCivic",
+      "aliases": [
+        "Core Civic",
+        "CoreCivic Inc."
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Publicly traded detention operator.",
+      "cross_record_count": 3,
+      "baseline_record_count": 9,
+      "related_party_ids": [
+        "boa",
+        "garfinkle",
+        "grande",
+        "hininger",
+        "ice",
+        "jpm",
+        "mayberry",
+        "swindle",
+        "webb"
+      ],
+      "cross_record_ids": [
+        "E08",
+        "E10",
+        "E16"
+      ],
+      "baseline_record_ids": [
+        "R006",
+        "R014",
+        "R022",
+        "R023",
+        "R024",
+        "R025",
+        "R026",
+        "R027",
+        "R092"
+      ]
+    },
+    {
+      "party_id": "correct",
+      "name": "Correct Commissary",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "winn"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R086"
+      ]
+    },
+    {
+      "party_id": "csi",
+      "name": "CSI Aviation",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 1,
+      "baseline_record_count": 4,
+      "related_party_ids": [
+        "avelo",
+        "ero",
+        "globalx"
+      ],
+      "cross_record_ids": [
+        "E45"
+      ],
+      "baseline_record_ids": [
+        "R035",
+        "R036",
+        "R038",
+        "R104"
+      ]
+    },
+    {
+      "party_id": "cbp",
+      "name": "Customs and Border Protection",
+      "aliases": [
+        "CBP",
+        "U.S. Customs and Border Protection"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 8,
+      "related_party_ids": [
+        "and",
+        "co-akiratechnologiesinc",
+        "co-allpointslogisticsllc",
+        "co-govplacellc",
+        "dhs",
+        "fisher",
+        "loyal",
+        "trail"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R002",
+        "R041",
+        "R074",
+        "R077",
+        "R103",
+        "C027",
+        "C028",
+        "C029"
+      ]
+    },
+    {
+      "party_id": "hininger",
+      "name": "Damon T. Hininger",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Public corporate compensation disclosure; no contract-specific personal profit is established.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "core"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R023"
+      ]
+    },
+    {
+      "party_id": "donahue",
+      "name": "David Donahue",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Public corporate compensation disclosure; no contract-specific personal profit is established.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "geo"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R021"
+      ]
+    },
+    {
+      "party_id": "fiszel",
+      "name": "David Fiszel",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Honeycomb investment correspondence concerning Palantir.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "kahn",
+        "pal"
+      ],
+      "cross_record_ids": [
+        "E50",
+        "E51"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "glazer",
+      "name": "David Glazer",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "pal"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R066"
+      ]
+    },
+    {
+      "party_id": "garfinkle",
+      "name": "David M. Garfinkle",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Public corporate compensation disclosure; no contract-specific personal profit is established.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "core"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R024"
+      ]
+    },
+    {
+      "party_id": "dhs",
+      "name": "Department of Homeland Security",
+      "aliases": [
+        "DHS"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "cbp",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R001",
+        "R002"
+      ]
+    },
+    {
+      "party_id": "db",
+      "name": "Deutsche Bank",
+      "aliases": [
+        "Deutsche Bank AG"
+      ],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Added for cross-network research; see individual evidence records.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "dbtca",
+        "ep"
+      ],
+      "cross_record_ids": [
+        "E13",
+        "E34"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "dbtca",
+      "name": "Deutsche Bank Trust Company Americas",
+      "aliases": [
+        "DBTCA"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Deutsche Bank subsidiary, named security trustee in 2021 GlobalX lease.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "db",
+        "globalx"
+      ],
+      "cross_record_ids": [
+        "E34",
+        "E35"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "dhsoig",
+      "name": "DHS Office of Inspector General",
+      "aliases": [
+        "DHS OIG",
+        "DHS Inspector General"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R101"
+      ]
+    },
+    {
+      "party_id": "dmg",
+      "name": "Disaster Management Group",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "Food services at Camp East Montana as of February 2026.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "camp"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R034"
+      ]
+    },
+    {
+      "party_id": "dor",
+      "name": "Dorchester County Detention Center",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 4,
+      "related_party_ids": [
+        "ara",
+        "ice",
+        "sec",
+        "well"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R045",
+        "R046",
+        "R047",
+        "R048"
+      ]
+    },
+    {
+      "party_id": "barak",
+      "name": "Ehud Barak",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Copied on Carbyne introduction; Kahn uncertain about co-investment or introduction.",
+      "cross_record_count": 1,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ep"
+      ],
+      "cross_record_ids": [
+        "E56"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "elpaso",
+      "name": "El Paso Service Processing Center",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "ice",
+        "keefe",
+        "talton"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R050",
+        "R051",
+        "R052"
+      ]
+    },
+    {
+      "party_id": "ero",
+      "name": "Enforcement and Removal Operations",
+      "aliases": [
+        "ERO",
+        "ICE ERO"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "ICE directorate, including detention, removal and alternatives to detention.",
+      "cross_record_count": 2,
+      "baseline_record_count": 25,
+      "related_party_ids": [
+        "bi",
+        "co-aisolutions87llc",
+        "co-bluehawkllc",
+        "co-capgeminigovernmentsolutionsllc",
+        "co-constellationinc",
+        "co-enproveracorp",
+        "co-fraudinc",
+        "co-globalrecoverygroupllc",
+        "co-gravitasprofessionalservicesllc",
+        "co-gssgovernmentsupportservicesllc",
+        "co-nationalprotectiveservicesllc",
+        "co-omniplexworldservicescorporation",
+        "co-responseaisolutionsllc",
+        "co-sosinternationalllc",
+        "corley",
+        "csi",
+        "g4s",
+        "ice",
+        "ihsc",
+        "imperial",
+        "pal",
+        "port",
+        "webb",
+        "winn"
+      ],
+      "cross_record_ids": [
+        "E14",
+        "E44"
+      ],
+      "baseline_record_ids": [
+        "R003",
+        "R035",
+        "R042",
+        "R061",
+        "R078",
+        "R079",
+        "R080",
+        "R081",
+        "R082",
+        "R097",
+        "R104",
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014"
+      ]
+    },
+    {
+      "party_id": "co-enproveracorp",
+      "name": "Enprovera Corp",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C001"
+      ]
+    },
+    {
+      "party_id": "co-enterprisetechnologysolutions",
+      "name": "Enterprise Technology Solutions",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "co-shadowdragon",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C035",
+        "C036"
+      ]
+    },
+    {
+      "party_id": "ergo",
+      "name": "ERGO Ltd",
+      "aliases": [
+        "Ergo Limited",
+        "ERGO"
+      ],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Named beneficiary on Reporty wire instruction; internal report records $1M investment via Ergo; independent settlement not verified.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "carbyne",
+        "stc"
+      ],
+      "cross_record_ids": [
+        "E54",
+        "E55"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "ftc",
+      "name": "Financial Trust Company, Inc.",
+      "aliases": [
+        "Financial Trust Company",
+        "Financial Trust"
+      ],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Epstein-owned entity in Apollo IPO review.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "apo",
+        "ep",
+        "sfl"
+      ],
+      "cross_record_ids": [
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "fisher",
+      "name": "Fisher Sand & Gravel",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Border infrastructure",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "cbp"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R077"
+      ]
+    },
+    {
+      "party_id": "ff",
+      "name": "Founders Fund",
+      "aliases": [
+        "Founders Fund"
+      ],
+      "kind": "Company",
+      "sector": "Border infrastructure",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 5,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "and",
+        "bly",
+        "carbyne",
+        "stephens",
+        "thiel"
+      ],
+      "cross_record_ids": [
+        "E05",
+        "E17",
+        "E59",
+        "E62",
+        "E72"
+      ],
+      "baseline_record_ids": [
+        "R076"
+      ]
+    },
+    {
+      "party_id": "co-fraudinc",
+      "name": "Fraud Inc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C002"
+      ]
+    },
+    {
+      "party_id": "g4s",
+      "name": "G4S Secure Solutions (USA)",
+      "aliases": [
+        "G4S",
+        "G4S Secure Solutions"
+      ],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 5,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "allied",
+        "ep",
+        "ero",
+        "wack"
+      ],
+      "cross_record_ids": [
+        "E43",
+        "E44",
+        "E65",
+        "E66",
+        "E67"
+      ],
+      "baseline_record_ids": [
+        "R042",
+        "R043"
+      ]
+    },
+    {
+      "party_id": "zoley",
+      "name": "George C. Zoley",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Public corporate compensation disclosure; no contract-specific personal profit is established.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "geo"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R020"
+      ]
+    },
+    {
+      "party_id": "globalx",
+      "name": "Global Crossing Airlines (GlobalX)",
+      "aliases": [
+        "GlobalX",
+        "Global X",
+        "Global Crossing Airlines"
+      ],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 2,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "csi",
+        "dbtca",
+        "globalparent"
+      ],
+      "cross_record_ids": [
+        "E35",
+        "E45"
+      ],
+      "baseline_record_ids": [
+        "R036",
+        "R037"
+      ]
+    },
+    {
+      "party_id": "globalparent",
+      "name": "Global Crossing Airlines Group",
+      "aliases": [
+        "Global Crossing Airlines Group Inc."
+      ],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "globalx"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R037"
+      ]
+    },
+    {
+      "party_id": "co-globalrecoverygroupllc",
+      "name": "Global Recovery Group, Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C014"
+      ]
+    },
+    {
+      "party_id": "gaoagency",
+      "name": "Government Accountability Office",
+      "aliases": [
+        "GAO",
+        "U.S. Government Accountability Office"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R100"
+      ]
+    },
+    {
+      "party_id": "co-govplacellc",
+      "name": "Govplace, Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "cbp"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C028"
+      ]
+    },
+    {
+      "party_id": "co-gravitasprofessionalservicesllc",
+      "name": "Gravitas Professional Services, Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C004"
+      ]
+    },
+    {
+      "party_id": "co-gssgovernmentsupportservicesllc",
+      "name": "Gss - Government Support Services Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C006"
+      ]
+    },
+    {
+      "party_id": "co-guidehouse",
+      "name": "Guidehouse",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "co-amiverollc"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C031"
+      ]
+    },
+    {
+      "party_id": "hig",
+      "name": "H.I.G. Capital",
+      "aliases": [
+        "HIG Capital",
+        "HIG"
+      ],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "keefe"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R055"
+      ]
+    },
+    {
+      "party_id": "haze",
+      "name": "Haze Trust",
+      "aliases": [
+        "Haze Trust"
+      ],
+      "kind": "Trust",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Named account/asset holder in internal January 2019 valuation report.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ep",
+        "jpm"
+      ],
+      "cross_record_ids": [
+        "E91",
+        "E92"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "hsi",
+      "name": "Homeland Security Investigations",
+      "aliases": [
+        "HSI",
+        "ICE HSI"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "ICE investigative directorate. HSI contracts are not necessarily deportation contracts.",
+      "cross_record_count": 3,
+      "baseline_record_count": 8,
+      "related_party_ids": [
+        "caci",
+        "clear",
+        "co-carahsoft",
+        "co-skopenow",
+        "ice",
+        "lex",
+        "pen",
+        "tr"
+      ],
+      "cross_record_ids": [
+        "E79",
+        "E81",
+        "E85"
+      ],
+      "baseline_record_ids": [
+        "R004",
+        "R068",
+        "R070",
+        "R071",
+        "R072",
+        "R073",
+        "C032",
+        "C037"
+      ]
+    },
+    {
+      "party_id": "honey",
+      "name": "Honeycomb Partners LP",
+      "aliases": [
+        "Honeycomb Partners",
+        "Honeycomb"
+      ],
+      "kind": "Fund",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Named recipient of five Southern Trust wires in Exhibit B.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "stc"
+      ],
+      "cross_record_ids": [
+        "E52",
+        "E88"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "ice",
+      "name": "ICE",
+      "aliases": [
+        "U.S. Immigration and Customs Enforcement",
+        "Immigration & Customs Enforcement"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "Immigration and Customs Enforcement",
+      "cross_record_count": 4,
+      "baseline_record_count": 47,
+      "related_party_ids": [
+        "access",
+        "acq",
+        "ags",
+        "aip",
+        "ament",
+        "amer",
+        "axon",
+        "bi",
+        "buffalo",
+        "camp",
+        "co-amiverollc",
+        "co-barbaricum",
+        "co-enterprisetechnologysolutions",
+        "core",
+        "dhs",
+        "dhsoig",
+        "dor",
+        "elpaso",
+        "ero",
+        "gaoagency",
+        "geo",
+        "hsi",
+        "ica",
+        "las",
+        "mtc",
+        "mvm",
+        "pal",
+        "pen",
+        "trail",
+        "via"
+      ],
+      "cross_record_ids": [
+        "E15",
+        "E16",
+        "E42",
+        "E83"
+      ],
+      "baseline_record_ids": [
+        "R001",
+        "R003",
+        "R004",
+        "R005",
+        "R006",
+        "R007",
+        "R008",
+        "R009",
+        "R010",
+        "R011",
+        "R012",
+        "R013",
+        "R014",
+        "R015",
+        "R016",
+        "R028",
+        "R029",
+        "R031",
+        "R039",
+        "R040",
+        "R044",
+        "R045",
+        "R049",
+        "R050",
+        "R054",
+        "R059",
+        "R060",
+        "R095",
+        "R100",
+        "R101",
+        "R102",
+        "C015",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C026",
+        "C030",
+        "C034",
+        "C035",
+        "C038",
+        "C039"
+      ]
+    },
+    {
+      "party_id": "ihsc",
+      "name": "ICE Health Service Corps",
+      "aliases": [
+        "IHSC"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "ero",
+        "phs",
+        "va"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R097",
+        "R098",
+        "R099"
+      ]
+    },
+    {
+      "party_id": "ica",
+      "name": "Immigration Centers of America",
+      "aliases": [
+        "ICA"
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Immigration detention and transport provider.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R010"
+      ]
+    },
+    {
+      "party_id": "imperial",
+      "name": "Imperial Regional Detention Facility",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Dated facility relationship; verify operator and service provider at case date.",
+      "cross_record_count": 0,
+      "baseline_record_count": 4,
+      "related_party_ids": [
+        "ero",
+        "ivgc",
+        "keefe",
+        "mtc"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R079",
+        "R087",
+        "R088",
+        "R089"
+      ]
+    },
+    {
+      "party_id": "ivgc",
+      "name": "Imperial Valley Gateway Center LLC",
+      "aliases": [
+        "IVGC"
+      ],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "imperial"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R087"
+      ]
+    },
+    {
+      "party_id": "staley",
+      "name": "James Edward (Jes) Staley",
+      "aliases": [
+        "Jes Staley",
+        "James Staley",
+        "James Edward Staley"
+      ],
+      "kind": "Person",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Former Barclays CEO; FCA final outcome in 2025.",
+      "cross_record_count": 2,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "barc",
+        "ep"
+      ],
+      "cross_record_ids": [
+        "E36",
+        "E37"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "ep",
+      "name": "Jeffrey Epstein",
+      "aliases": [
+        "Jeffrey E. Epstein"
+      ],
+      "kind": "Person",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Added for cross-network research; see individual evidence records.",
+      "cross_record_count": 20,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "adfin",
+        "barak",
+        "black",
+        "bly",
+        "carbyne",
+        "db",
+        "ftc",
+        "g4s",
+        "haze",
+        "jpm",
+        "kahn",
+        "pal",
+        "staley",
+        "stc",
+        "thiel",
+        "valar",
+        "wack"
+      ],
+      "cross_record_ids": [
+        "E01",
+        "E02",
+        "E06",
+        "E12",
+        "E13",
+        "E18",
+        "E19",
+        "E26",
+        "E36",
+        "E46",
+        "E47",
+        "E48",
+        "E53",
+        "E56",
+        "E64",
+        "E66",
+        "E68",
+        "E77",
+        "E89",
+        "E92"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "corley",
+      "name": "Joe Corley Processing Center",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Dated facility relationship; verify operator and service provider at case date.",
+      "cross_record_count": 0,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "ero",
+        "geo",
+        "keefe"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R080",
+        "R090",
+        "R091"
+      ]
+    },
+    {
+      "party_id": "jpm",
+      "name": "JPMorgan Chase Bank / group",
+      "aliases": [
+        "JPMorgan Chase",
+        "JP Morgan",
+        "J.P. Morgan",
+        "JPMorgan",
+        "Chase Bank"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Added for cross-network research; see individual evidence records.",
+      "cross_record_count": 5,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "amenthold",
+        "core",
+        "ep",
+        "geo",
+        "haze"
+      ],
+      "cross_record_ids": [
+        "E06",
+        "E07",
+        "E08",
+        "E39",
+        "E91"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "keefe",
+      "name": "Keefe Group",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 5,
+      "related_party_ids": [
+        "access",
+        "corley",
+        "elpaso",
+        "hig",
+        "imperial"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R051",
+        "R053",
+        "R055",
+        "R089",
+        "R091"
+      ]
+    },
+    {
+      "party_id": "las",
+      "name": "LaSalle Corrections",
+      "aliases": [
+        "LaSalle"
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Detention operator; direct and indirect contracts.",
+      "cross_record_count": 0,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "ice",
+        "winn"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R008",
+        "R015",
+        "R085"
+      ]
+    },
+    {
+      "party_id": "lasmgmt",
+      "name": "LaSalle Management",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "winn"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R084"
+      ]
+    },
+    {
+      "party_id": "black",
+      "name": "Leon Black",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Added for cross-network research; see individual evidence records.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "apo",
+        "boa",
+        "ep"
+      ],
+      "cross_record_ids": [
+        "E11",
+        "E12",
+        "E29"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "lex",
+      "name": "LexisNexis Risk Solutions",
+      "aliases": [
+        "LexisNexis",
+        "Lexis Nexis"
+      ],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 2,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "hsi",
+        "relx"
+      ],
+      "cross_record_ids": [
+        "E80",
+        "E81"
+      ],
+      "baseline_record_ids": [
+        "R068",
+        "R069"
+      ]
+    },
+    {
+      "party_id": "ladoc",
+      "name": "Louisiana Department of Public Safety and Corrections",
+      "aliases": [
+        "Louisiana DOC",
+        "Louisiana DPS&C"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "winn"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R083"
+      ]
+    },
+    {
+      "party_id": "loyal",
+      "name": "Loyal Source Government Services",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "Medical care contractor documented at Camp East Montana inspection.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "camp",
+        "cbp"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R033",
+        "R103"
+      ]
+    },
+    {
+      "party_id": "mayberry",
+      "name": "Lucibeth N. Mayberry",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Public corporate compensation disclosure; no contract-specific personal profit is established.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "core"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R027"
+      ]
+    },
+    {
+      "party_id": "mtc",
+      "name": "Management & Training Corp.",
+      "aliases": [
+        "MTC",
+        "Management and Training Corporation",
+        "Management & Training Corporation"
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Privately held detention operator.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "ice",
+        "imperial"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R007",
+        "R088"
+      ]
+    },
+    {
+      "party_id": "mvm",
+      "name": "MVM Inc.",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R039"
+      ]
+    },
+    {
+      "party_id": "nana",
+      "name": "NANA Regional Corporation",
+      "aliases": [
+        "NANA"
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Alaska Native corporation; parent of Akima. No individual shareholder payout implied.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "akima"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R019"
+      ]
+    },
+    {
+      "party_id": "co-nationalprotectiveservicesllc",
+      "name": "National Protective Services, Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C010"
+      ]
+    },
+    {
+      "party_id": "co-omniplexworldservicescorporation",
+      "name": "Omniplex World Services Corporation",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C013"
+      ]
+    },
+    {
+      "party_id": "pal",
+      "name": "Palantir Technologies",
+      "aliases": [
+        "Palantir",
+        "Palantir Technologies Inc."
+      ],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 6,
+      "baseline_record_count": 18,
+      "related_party_ids": [
+        "cohen",
+        "ep",
+        "ero",
+        "fiszel",
+        "glazer",
+        "ice",
+        "kahn",
+        "karp",
+        "sankar",
+        "stephens",
+        "taylor",
+        "thiel"
+      ],
+      "cross_record_ids": [
+        "E04",
+        "E14",
+        "E47",
+        "E49",
+        "E51",
+        "E61"
+      ],
+      "baseline_record_ids": [
+        "R061",
+        "R062",
+        "R063",
+        "R064",
+        "R065",
+        "R066",
+        "R067",
+        "C015",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C026"
+      ]
+    },
+    {
+      "party_id": "luckey",
+      "name": "Palmer Luckey",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Border infrastructure",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "and"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R075"
+      ]
+    },
+    {
+      "party_id": "swindle",
+      "name": "Patrick D. Swindle",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Public corporate compensation disclosure; no contract-specific personal profit is established.",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "core"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R022",
+        "R025"
+      ]
+    },
+    {
+      "party_id": "pen",
+      "name": "PenLink",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "hsi",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R072",
+        "C034"
+      ]
+    },
+    {
+      "party_id": "thiel",
+      "name": "Peter Thiel",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 7,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "clear",
+        "ep",
+        "ff",
+        "pal",
+        "valar"
+      ],
+      "cross_record_ids": [
+        "E01",
+        "E03",
+        "E04",
+        "E05",
+        "E18",
+        "E46",
+        "E84"
+      ],
+      "baseline_record_ids": [
+        "R063"
+      ]
+    },
+    {
+      "party_id": "platinum",
+      "name": "Platinum Equity",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "sec"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R056"
+      ]
+    },
+    {
+      "party_id": "port",
+      "name": "Port Isabel Detention Center",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Dated facility relationship; verify operator and service provider at case date.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R082"
+      ]
+    },
+    {
+      "party_id": "relx",
+      "name": "RELX",
+      "aliases": [
+        "Reed Elsevier"
+      ],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 2,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "bly",
+        "lex"
+      ],
+      "cross_record_ids": [
+        "E71",
+        "E80"
+      ],
+      "baseline_record_ids": [
+        "R069"
+      ]
+    },
+    {
+      "party_id": "co-responseaisolutionsllc",
+      "name": "Response Ai Solutions, Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C008"
+      ]
+    },
+    {
+      "party_id": "kahn",
+      "name": "Richard Kahn",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Epstein financial adviser; House deposition witness.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ep",
+        "fiszel",
+        "pal"
+      ],
+      "cross_record_ids": [
+        "E48",
+        "E49",
+        "E50"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "taylor",
+      "name": "Ryan Taylor",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "pal"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R067"
+      ]
+    },
+    {
+      "party_id": "sec",
+      "name": "Securus Technologies",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "dor",
+        "platinum"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R048",
+        "R056"
+      ]
+    },
+    {
+      "party_id": "seed",
+      "name": "Seed Media Group",
+      "aliases": [
+        "Seed Media"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Business discussed in loan and proposed sale correspondence.",
+      "cross_record_count": 1,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "bly"
+      ],
+      "cross_record_ids": [
+        "E69"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "co-shadowdragon",
+      "name": "ShadowDragon",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "co-enterprisetechnologysolutions"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C036"
+      ]
+    },
+    {
+      "party_id": "sankar",
+      "name": "Shyam Sankar",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "pal"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R065"
+      ]
+    },
+    {
+      "party_id": "co-skopenow",
+      "name": "Skopenow",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "hsi"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C037"
+      ]
+    },
+    {
+      "party_id": "co-sosinternationalllc",
+      "name": "Sos International Llc",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Monitoring & investigations",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ero"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C005"
+      ]
+    },
+    {
+      "party_id": "sfl",
+      "name": "Southern Financial LLC",
+      "aliases": [
+        "Southern Financial"
+      ],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Epstein-affiliated entity identified in 2021 review; distinct from Southern Trust.",
+      "cross_record_count": 1,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ftc"
+      ],
+      "cross_record_ids": [
+        "E28"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "stc",
+      "name": "Southern Trust Company, Inc.",
+      "aliases": [
+        "Southern Trust",
+        "STC"
+      ],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Epstein-controlled entity identified in NYDFS and Senate records.",
+      "cross_record_count": 12,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "adfin",
+        "boa",
+        "ep",
+        "ergo",
+        "honey",
+        "vf2",
+        "vf3"
+      ],
+      "cross_record_ids": [
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E52",
+        "E54",
+        "E75",
+        "E86",
+        "E87",
+        "E88",
+        "E90"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "cohen",
+      "name": "Stephen Cohen",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "pal"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R064"
+      ]
+    },
+    {
+      "party_id": "talton",
+      "name": "Talton Communications",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "elpaso"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R052"
+      ]
+    },
+    {
+      "party_id": "geo",
+      "name": "The GEO Group",
+      "aliases": [
+        "GEO Group",
+        "GEO Group Inc."
+      ],
+      "kind": "Company",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Publicly traded detention and supervision contractor.",
+      "cross_record_count": 4,
+      "baseline_record_count": 8,
+      "related_party_ids": [
+        "barc",
+        "bi",
+        "boa",
+        "corley",
+        "donahue",
+        "ice",
+        "jpm",
+        "zoley"
+      ],
+      "cross_record_ids": [
+        "E07",
+        "E09",
+        "E15",
+        "E38"
+      ],
+      "baseline_record_ids": [
+        "R005",
+        "R011",
+        "R012",
+        "R013",
+        "R020",
+        "R021",
+        "R058",
+        "R090"
+      ]
+    },
+    {
+      "party_id": "wack",
+      "name": "The Wackenhut Corporation",
+      "aliases": [
+        "Wackenhut",
+        "Wackenhut Corporation"
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Same legal entity renamed G4S Secure Solutions (USA) in 2010.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "agw",
+        "ep",
+        "g4s"
+      ],
+      "cross_record_ids": [
+        "E63",
+        "E64",
+        "E65"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "trparent",
+      "name": "Thomson Reuters Corporation",
+      "aliases": [
+        "Thomson Reuters",
+        "Thomson Reuters Corp."
+      ],
+      "kind": "Company",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Parent group; distinct from Thomson Reuters Special Services.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "bly",
+        "glocer",
+        "tr"
+      ],
+      "cross_record_ids": [
+        "E70",
+        "E74",
+        "E78"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "tr",
+      "name": "Thomson Reuters Special Services",
+      "aliases": [
+        "TRSS",
+        "Thomson Reuters Special Services LLC"
+      ],
+      "kind": "Company",
+      "sector": "Data & monitoring",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 2,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "hsi",
+        "trparent"
+      ],
+      "cross_record_ids": [
+        "E78",
+        "E79"
+      ],
+      "baseline_record_ids": [
+        "R070"
+      ]
+    },
+    {
+      "party_id": "glocer",
+      "name": "Tom Glocer",
+      "aliases": [
+        "Thomas Glocer"
+      ],
+      "kind": "Public business figure",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Thomson Reuters CEO in 2010; former CEO by 2013 AdFin financing.",
+      "cross_record_count": 3,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "adfin",
+        "bly",
+        "trparent"
+      ],
+      "cross_record_ids": [
+        "E73",
+        "E74",
+        "E76"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "stephens",
+      "name": "Trae Stephens",
+      "aliases": [],
+      "kind": "Person",
+      "sector": "Financial bridge",
+      "origin": "Supplementary research",
+      "description": "Founders Fund partner; former Palantir employee; Anduril co-founder.",
+      "cross_record_count": 4,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "and",
+        "elichai",
+        "ff",
+        "pal"
+      ],
+      "cross_record_ids": [
+        "E58",
+        "E59",
+        "E60",
+        "E61"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "trail",
+      "name": "Trailboss Enterprises",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Transport",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "cbp",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R040",
+        "R041"
+      ]
+    },
+    {
+      "party_id": "trinity",
+      "name": "Trinity Services",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Facility operations",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "webb"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R093"
+      ]
+    },
+    {
+      "party_id": "army",
+      "name": "U.S. Army",
+      "aliases": [
+        "US Army",
+        "United States Army"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "acq"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R096"
+      ]
+    },
+    {
+      "party_id": "phs",
+      "name": "U.S. Public Health Service",
+      "aliases": [
+        "USPHS",
+        "US Public Health Service"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ihsc"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R099"
+      ]
+    },
+    {
+      "party_id": "va",
+      "name": "VA Financial Services Center",
+      "aliases": [
+        "VA FSC",
+        "Veterans Affairs Financial Services Center"
+      ],
+      "kind": "Government",
+      "sector": "Government",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "ihsc"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R098"
+      ]
+    },
+    {
+      "party_id": "vf2",
+      "name": "Valar Global Fund II LP",
+      "aliases": [
+        "Valar Global Fund II",
+        "Valar Fund II",
+        "Valar Fund 2"
+      ],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Distinct investment fund with historical commitment and listed wire transfers.",
+      "cross_record_count": 4,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "stc",
+        "valar"
+      ],
+      "cross_record_ids": [
+        "E20",
+        "E21",
+        "E24",
+        "E86"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "vf3",
+      "name": "Valar Global Fund III LP",
+      "aliases": [
+        "Valar Global Fund III",
+        "Valar Fund III",
+        "Valar Fund 3"
+      ],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Distinct investment fund with historical commitment and listed wire transfers.",
+      "cross_record_count": 4,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "stc",
+        "valar"
+      ],
+      "cross_record_ids": [
+        "E22",
+        "E23",
+        "E25",
+        "E87"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "valar",
+      "name": "Valar Ventures",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Epstein records",
+      "origin": "Supplementary research",
+      "description": "Added for cross-network research; see individual evidence records.",
+      "cross_record_count": 4,
+      "baseline_record_count": 0,
+      "related_party_ids": [
+        "ep",
+        "thiel",
+        "vf2",
+        "vf3"
+      ],
+      "cross_record_ids": [
+        "E02",
+        "E03",
+        "E24",
+        "E25"
+      ],
+      "baseline_record_ids": []
+    },
+    {
+      "party_id": "via",
+      "name": "ViaPath (Global Tel-Link)",
+      "aliases": [
+        "Global Tel Link",
+        "Global Tel-Link",
+        "GTL",
+        "ViaPath Technologies"
+      ],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 2,
+      "related_party_ids": [
+        "american",
+        "ice"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R049",
+        "R057"
+      ]
+    },
+    {
+      "party_id": "webb",
+      "name": "Webb County Detention Center",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Dated facility relationship; verify operator and service provider at case date.",
+      "cross_record_count": 0,
+      "baseline_record_count": 3,
+      "related_party_ids": [
+        "core",
+        "ero",
+        "trinity"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R081",
+        "R092",
+        "R093"
+      ]
+    },
+    {
+      "party_id": "well",
+      "name": "Wellpath",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Medical & detainee services",
+      "origin": "Original tracker",
+      "description": "",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "dor"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R046"
+      ]
+    },
+    {
+      "party_id": "winn",
+      "name": "Winn Correctional Center",
+      "aliases": [],
+      "kind": "Facility",
+      "sector": "Detention",
+      "origin": "Original tracker",
+      "description": "Dated facility relationship; verify operator and service provider at case date.",
+      "cross_record_count": 0,
+      "baseline_record_count": 5,
+      "related_party_ids": [
+        "correct",
+        "ero",
+        "ladoc",
+        "las",
+        "lasmgmt"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "R078",
+        "R083",
+        "R084",
+        "R085",
+        "R086"
+      ]
+    },
+    {
+      "party_id": "co-zignallabs",
+      "name": "Zignal Labs",
+      "aliases": [],
+      "kind": "Company",
+      "sector": "Surveillance & technology",
+      "origin": "Original tracker",
+      "description": "Archive-derived contractor or supplier record; see dossier for evidence status.",
+      "cross_record_count": 0,
+      "baseline_record_count": 1,
+      "related_party_ids": [
+        "co-carahsoft"
+      ],
+      "cross_record_ids": [],
+      "baseline_record_ids": [
+        "C033"
+      ]
+    }
+  ],
+  "partyIndexVersion": "1"
 }
